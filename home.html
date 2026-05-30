@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-E12FKEGH00"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-E12FKEGH00');
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Rede Limpa - Especialistas em organização de infraestrutura urbana e sustentabilidade. Remoção de fios ociosos, reciclagem e cidades mais limpas.">
+  <link rel="shortcut icon" href="../img/Logo_rede_limpa.png" type="image/x-icon">
+  <title>Rede Limpa - Limpando o Presente, Plantando o Futuro</title>
+
+  <!-- Font Awesome para ícones -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Fontes modernas do Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="css/home.css">
+  <script src="//code.jivosite.com/widget/JNpCRiZTHf" async></script>
+</head>
+
+<body>
+
+  <!-- ===== SKIP LINK PARA ACESSIBILIDADE ===== -->
+  <a href="#main-content" class="skip-link">Pular para o conteúdo principal</a>
+
+  <!-- ===== HEADER ACESSÍVEL ===== -->
+  <header>
+    <div class="header-container">
+      <div class="logo-container">
+        <a href="home.html" aria-label="Página inicial Rede Limpa">
+          <img src="../img/Logo_rede_limpa.png" alt="Logo Rede Limpa" style="height: 50px; width: auto;">
+        </a>
+      </div>
+
+      <!-- Menu Hamburguer com ARIA -->
+      <button class="hamburger" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">
+        <span class="line" aria-hidden="true"></span>
+        <span class="line" aria-hidden="true"></span>
+        <span class="line" aria-hidden="true"></span>
+      </button>
+
+      <!-- Menu de Navegação COM ÍCONES e ARIA -->
+      <nav id="menu" aria-label="Menu principal">
+        <ul class="menu-nav">
+          <li><a href="home.html" class="nav-link" aria-current="page"><i class="fas fa-home" aria-hidden="true"></i>
+              Home</a></li>
+          <li><a href="#quem-somos" class="nav-link"><i class="fas fa-info-circle" aria-hidden="true"></i> Quem
+              Somos</a></li>
+
+          <li class="has-submenu">
+            <a href="#" class="nav-link" id="servicos-link" aria-expanded="false" aria-haspopup="true"><i
+                class="fas fa-cogs" aria-hidden="true"></i> Serviços <i class="fas fa-chevron-down"
+                aria-hidden="true"></i></a>
+            <div class="submenu-container" role="menu" aria-labelledby="servicos-link">
+              <ul class="submenu">
+                <li><a href="pesquisa/pesquisa.html" role="menuitem"><i class="fas fa-chart-simple"
+                      aria-hidden="true"></i> Pesquisa</a></li>
+                <li><a href="#fusao-fibra" role="menuitem"><i class="fas fa-bolt" aria-hidden="true"></i> Fusão de Fibra
+                    Óptica</a></li>
+                <li><a href="#manutencao-redes" role="menuitem"><i class="fas fa-network-wired" aria-hidden="true"></i>
+                    Manutenção de Redes</a></li>
+                <li><a href="#instalacao-cameras" role="menuitem"><i class="fas fa-video" aria-hidden="true"></i>
+                    Instalação de Câmeras VoIP</a></li>
+                <li><a href="#limpeza-cabos" role="menuitem"><i class="fas fa-broom" aria-hidden="true"></i> Limpeza de
+                    Cabos Ociosos</a></li>
+              </ul>
+            </div>
+          </li>
+
+          <li><a href="abertura_chamado.html" class="nav-link"><i class="fas fa-headset" aria-hidden="true"></i> Abrir
+              Chamado</a></li>
+          <li><a href="trabalhe_conosco.html" class="nav-link"><i class="fas fa-briefcase" aria-hidden="true"></i>
+              Trabalhe conosco</a></li>
+          <li><a href="#contato" class="nav-link"><i class="fas fa-envelope" aria-hidden="true"></i> Contato</a></li>
+          <li><a href="noticias.html" class="nav-link"><i class="fas fa-newspaper" aria-hidden="true"></i> Notícia</a>
+          </li>
+          <li><a href="nossos_parceiros.html" class="nav-link"><i class="fas fa-handshake" aria-hidden="true"></i>
+              Nossos Parceiros</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Conteúdo principal com ID para skip link -->
+  <main class="container_main" id="main-content">
+
+    <!-- Hero Section com Postinho acessível -->
+    <section class="hero-section" aria-labelledby="hero-title">
+      <div class="hero-content">
+        <div class="hero-text">
+          <h1 id="hero-title" class="hero-title">Rede Limpa</h1>
+          <p class="hero-subtitle">Limpando o Presente, Plantando o Futuro</p>
+          <p class="hero-description">Especialistas em organização de infraestrutura urbana e sustentabilidade</p>
+          <div class="hero-buttons">
+            <a href="#quem-somos" class="btn btn-primary">Conheça nossa história</a>
+            <a href="abertura_chamado.html" class="btn btn-secondary">Abrir chamado</a>
+            <a href="fabio.html" class="btn btn-secondary">Consultor de Parcerias</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="avatar-container">
+            <!-- Balão com aria-live para leitor de tela -->
+            <div class="speech-bubble" id="speechBubble" aria-live="polite" aria-atomic="true">
+              <div id="typingText">Oi, eu sou o Postinho!</div>
+            </div>
+            <div class="avatar">
+              <img src="../img/Postinho.png" alt="Postinho, mascote da Rede Limpa">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Carrossel acessível -->
+    <section class="carousel-section" aria-label="Galeria de imagens e vídeos">
+      <div class="carousel-container">
+        <div class="carousel">
+          <div class="carousel-track">
+            <div class="carousel-item">
+              <img src="../img/responsabilidade_ambiental.png" alt="Responsabilidade ambiental - reciclagem de cabos">
+            </div>
+            <div class="carousel-item">
+              <img src="../img/tele_chico.jpg" alt="Equipe Rede Limpa trabalhando">
+            </div>
+            <div class="carousel-item">
+              <img src="../img/trabalhando_com_responsabilidade_ambiental.png"
+                alt="Trabalhando com responsabilidade ambiental">
+            </div>
+            <div class="carousel-item">
+              <img src="../img/AM_telecon.jpeg" alt="Parceiros AM Telecom">
+            </div>
+            <div class="carousel-item">
+              <video class="carousel-item" autoplay loop muted playsinline
+                aria-label="Vídeo institucional da Rede Limpa">
+                <source src="../Videos/parceria.mp4" type="video/mp4">
+              </video>
+            </div>
+            <div class="carousel-item">
+              <img src="../img/tele_chico.jpg" alt="Equipe Rede Limpa">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Nossa História -->
+    <section class="content-section">
+      <div class="section-header">
+        <h2>Nossa História</h2>
+      </div>
+      <div class="content-container">
+        <p class="content-text">
+          Você já viu muitos postes de energia nas ruas, certo? Às vezes, nesses postes, há tantas coisas grudadas neles
+          que pode ser difícil ver o que está ao redor. Isso é o que chamamos de poluição visual.
+        </p>
+        <p class="content-text">
+          Imagine que você tem um quadro bonito em sua casa, mas em vez de olhar só para o quadro, há muitas coisas
+          coladas nele, como adesivos, papéis e desenhos. Isso faria com que fosse difícil apreciar a beleza do quadro,
+          não é mesmo? É mais ou menos assim com os postes de energia.
+        </p>
+        <p class="content-text">
+          Quando muitas coisas são penduradas nos postes, como cartazes, faixas, fios extras e coisas assim, pode ficar
+          confuso e bagunçado. Isso não só deixa as ruas menos bonitas, mas também pode ser perigoso, porque pode
+          distrair os motoristas e causar acidentes.
+        </p>
+        <p class="content-text">
+          Por isso, é importante manter os postes de energia limpos e organizados, para que possamos apreciar a beleza
+          das ruas e garantir a segurança de todos. É ai que entra a Rede limpa, mas quem é a Rede limpa?
+        </p>
+        <p class="content-text">
+          A Rede Limpa nasceu como Pessoa Jurídica em 19/05/2022 em Campo Grande – MS, mas vamos falar sobre como tudo
+          começou! Seu fundador, Francisco Vilar Marcondes, natural de Santos – SP, fez seu primeiro curso técnico em
+          informática em 1999. Nos anos seguintes, buscou mais conhecimento técnico, realizando cursos em redes de
+          computadores pelo Senai, IFMS e Pronatec. No entanto, foi na área de telecomunicações que ele se apaixonou,
+          trabalhando como técnico de instalação e reparo de internet na Etelge(Net) LTDA, Telemont (Oi) S/A e
+          Telefonica Vivo S/A, acumulando 15 anos de experiência.
+        </p>
+        <p class="content-text">
+          Apaixonado pelo que fazia, Francisco percebeu que muitas empresas de telecomunicações apenas instalavam fios e
+          fibras nos postes de energia, sem se preocupar com os problemas causados por fios soltos e baixos nas vias
+          públicas, que <a id="video-link" href="../Videos/rede%20limpa.mp4" target="_blank"
+            aria-label="Assistir vídeo sobre acidentes causados por fios soltos">resultavam em acidentes</a>, inclusive
+          fatais. Além disso, o excesso de fios nos postes gerava poluição visual na cidade. Com o objetivo de
+          contribuir para resolver esses problemas e oferecer suporte técnico às operadoras, provedores, concessionárias
+          de energia, prefeituras e à população, nasceu a Rede Limpa.
+        </p>
+        <p class="content-text">
+          Essa empresa se dedica à retirada de fios e fibras inutilizados dos postes de energia. O símbolo de reciclável
+          junto com o nome Rede Limpa representa a preocupação da empresa e de seu fundador com a sustentabilidade, pois
+          todo o material retirado dos postes, como fios e fibras em desuso, é enviado de volta para a indústria e
+          transformado em matéria-prima novamente. Assim, a Rede Limpa não só mantém as redes organizadas, mas também
+          promove a sustentabilidade.
+        </p>
+      </div>
+    </section>
+
+    <!-- Quem Somos -->
+    <section id="quem-somos" class="content-section">
+      <div class="section-header">
+        <h2>Quem Somos</h2>
+      </div>
+      <div class="content-container">
+        <p class="content-text">
+          A Rede Limpa é uma empresa especializada na manutenção, organização e limpeza de cabos de internet e outros
+          fios ociosos em postes. Nosso trabalho elimina a poluição visual causada por fios desnecessários, contribuindo
+          para a segurança, estética e eficiência da infraestrutura urbana.
+        </p>
+        <p class="content-text">
+          Com uma equipe altamente capacitada e tecnologia de ponta, atuamos para promover cidades mais limpas, seguras
+          e organizadas, tornando o ambiente urbano mais agradável para moradores, empresas e visitantes.
+        </p>
+      </div>
+    </section>
+
+    <!-- Onde Atuamos -->
+    <section class="content-section">
+      <div class="section-header">
+        <h2>Onde Atuamos</h2>
+      </div>
+      <div class="content-container">
+        <p class="content-text">
+          Atendemos municípios de diferentes tamanhos e regiões, adaptando nossos serviços às necessidades locais.
+          A Rede Limpa está preparada para trabalhar em áreas urbanas densas, onde a desordem de fios é mais frequente,
+          e também em comunidades menores, garantindo que todas as cidades possam contar com uma infraestrutura moderna
+          e
+          funcional.
+        </p>
+      </div>
+    </section>
+
+    <!-- Como Trabalhamos -->
+    <section class="content-section">
+      <div class="section-header">
+        <h2>Como Trabalhamos</h2>
+      </div>
+      <div class="content-container">
+        <div class="process-steps">
+          <div class="step">
+            <div class="step-number" aria-hidden="true">1</div>
+            <h3>Diagnóstico Inicial</h3>
+            <p>Realizamos uma inspeção detalhada para mapear os postes mais problemáticos.</p>
+          </div>
+          <div class="step">
+            <div class="step-number" aria-hidden="true">2</div>
+            <h3>Planejamento Estratégico</h3>
+            <p>Organizamos um cronograma de ações em parceria com a prefeitura e empresas de telecomunicações.</p>
+          </div>
+          <div class="step">
+            <div class="step-number" aria-hidden="true">3</div>
+            <h3>Execução dos Serviços</h3>
+            <p>Nossa equipe limpa, organiza e elimina os fios ociosos com total segurança.</p>
+          </div>
+          <div class="step">
+            <div class="step-number" aria-hidden="true">4</div>
+            <h3>Manutenção Preventiva</h3>
+            <p>Oferecemos planos de acompanhamento para garantir que a organização seja mantida ao longo do tempo.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Missão, Visão e Valores -->
+    <section class="content-section">
+      <div class="section-header">
+        <h2>Missão, Visão e Valores</h2>
+      </div>
+      <div class="content-container">
+        <div class="mission-vision-container">
+          <div class="mission-vision-item">
+            <div class="mv-header">
+              <h3>Missão</h3>
+            </div>
+            <div class="mv-content">
+              <div class="mv-image">
+                <img class="zoom-effect" src="../img/Normas de fiação.jpg"
+                  alt="Regras de cabeamento para um ambiente mais limpo e seguro">
+              </div>
+              <div class="mv-text">
+                <p>
+                  Na Rede Limpa, nossa missão é garantir o serviço de <a href="docs/Lei Complementa 348.pdf"
+                    aria-label="Baixar PDF da Lei Complementar 348">Lei 348/2019</a>,
+                  que determina que as concessionárias de serviços de telecomunicações devem remover cabos e fiação em
+                  excesso e sem uso, combater a poluição visual nas cidades e condomínios, removendo de forma
+                  responsável os cabos de internet desativados nos postes e reciclando-os.
+                </p>
+                <p>
+                  Buscamos promover um ambiente mais limpo, garantindo a integridade física e a segurança de nossos
+                  colaboradores, enquanto oferecemos um serviço eficiente e confiável aos nossos clientes.
+                </p>
+                <p>
+                  Te convido para que conheça o CEO da Rede Limpa.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="mission-vision-item">
+            <div class="mv-header">
+              <h3>Visão</h3>
+            </div>
+            <div class="mv-content">
+              <div class="mv-video">
+                <video controls class="video zoom-effect"
+                  aria-label="Vídeo de apresentação do CEO Francisco Vilar Marcondes">
+                  <source src="../Videos/francisco_vilar_marcondes.mp4" type="video/mp4">
+                </video>
+              </div>
+              <div class="mv-text">
+                <p>
+                  Nosso objetivo na Rede Limpa é ser referência na redução da poluição visual urbana, estabelecendo
+                  padrões de excelência em reciclagem de cabos de internet desativados. Queremos ser reconhecidos como
+                  agentes de mudança positiva, transformando desafios ambientais em oportunidades de inovação e
+                  crescimento sustentável para nossas comunidades, sempre priorizando a integridade física e a segurança
+                  de nossos colaboradores.
+                </p>
+                <p>
+                  <a href="abertura_chamado.html" class="text-link">Aqui você pode abrir um chamado</a>.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="mission-vision-item">
+            <div class="mv-header">
+              <h3>Responsabilidade Ambiental</h3>
+            </div>
+            <div class="mv-content">
+              <div class="mv-image">
+                <img class="zoom-effect" src="../img/IMG-20240222-WA0010.jpg"
+                  alt="Destino Recicle - material sendo transformado em nova matéria-prima">
+              </div>
+              <div class="mv-text">
+                <p>
+                  A Rede Limpa tem como compromisso promover a sustentabilidade por meio da remoção responsável de cabos
+                  e fios desativados em postes de energia. Todo o material coletado é reciclado, transformando resíduos
+                  em nova matéria-prima, contribuindo para a redução da poluição visual e ambiental.
+                </p>
+                <p>
+                  Nosso trabalho garante cidades mais limpas e organizadas, reforçando a segurança e valorizando o meio
+                  ambiente. Essa é a nossa responsabilidade: cuidar do planeta e tornar as comunidades mais
+                  sustentáveis.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Novos Projetos -->
+    <section class="content-section">
+      <div class="section-header">
+        <h2>Novos Projetos</h2>
+      </div>
+      <div class="content-container">
+        <div class="project-container">
+          <div class="project-image">
+            <img class="zoom-effect" src="../img/Fios Verde.jpg" alt="Projeto Fios Verde - transformando cidades">
+          </div>
+          <div class="project-text">
+            <h3>Dos Fios ao Verde: Transformando Cidades e Criando um Futuro Sustentável</h3>
+            <p>
+              <strong>Iniciativa pioneira alia despoluição visual e infraestrutura à arborização urbana, oferecendo uma
+                solução completa e inovadora para gestores públicos.</strong>
+            </p>
+            <p>
+              Em um cenário onde as cidades brasileiras clamam por soluções inteligentes que unam desenvolvimento,
+              sustentabilidade e bem-estar, uma empresa emerge com um projeto audacioso que vai além do serviço
+              convencional. A Rede Limpa, especializada na limpeza e retirada de fios ociosos de telefonia e internet,
+              está lançando uma iniciativa que promete revolucionar a paisagem urbana: o projeto "Poste Limpo, Cidade
+              Verde".
+            </p>
+            <p>
+              A ideia, nascida no coração do Comando Operacional da empresa, sob a liderança visionária de Francisco
+              Vilar Marcondes, representa um <strong>COMPROMISSO VOLUNTÁRIO</strong> de responsabilidade socioambiental.
+              Como parte de seu <strong>COMPROMETIMENTO ESPONTÂNEO</strong> com a sustentabilidade, a Rede Limpa
+              <strong>PROPÕE QUE</strong>, a cada conjunto de postes revitalizados, uma porcentagem mínima do valor do
+              contrato seja destinada a um fundo municipal de arborização urbana, <strong>SEM CARÁTER
+                OBRIGATÓRIO</strong>,
+              garantindo o plantio e manutenção de árvores nativas <strong>DE ACORDO COM AS POSSIBILIDADES TÉCNICAS E
+                ORÇAMENTÁRIAS</strong>.
+            </p>
+          </div>
+        </div>
+
+        <div class="project-details">
+          <h3>Mais do que um Serviço, uma Parceria pelo Futuro</h3>
+          <p>
+            Enquanto muitas empresas focam apenas no resultado final imediato, a Rede Limpa enxerga o futuro. O projeto
+            não se trata de uma <strong>OBRIGAÇÃO CONTRATUAL</strong>, mas de estabelecer uma parceria de longo prazo
+            com
+            o poder público, com um legado tangível e positivo para a comunidade.
+          </p>
+          <p>
+            "Nosso slogan sempre carregou a bandeira da 'Responsabilidade Ambiental'", explica Francisco Vilar
+            Marcondes, do Comando Operacional da Rede Limpa. "Desenvolvemos esta proposta como uma
+            <strong>CONTRIBUIÇÃO VOLUNTÁRIA E ESPONTÂNEA</strong> para as cidades onde atuamos. Queremos ir além da
+            simples limpeza dos postes; queremos deixar um legado ambiental positivo, <strong>SEMPRE RESPEITANDO AS
+              DIRETRIZES MUNICIPAIS E AS CONDIÇÕES ESPECÍFICAS DE CADA CONTRATO</strong>."
+          </p>
+        </div>
+
+        <div class="project-container">
+          <div class="project-image">
+            <img class="zoom-effect" src="../img/Fios Verde sustentavel.jpg" alt="Projeto Fios Verde Sustentável">
+          </div>
+          <div class="project-text">
+            <h3>Por que os Gestores Públicos Devem Olhar para Esta Ideia?</h3>
+            <div class="benefits-list">
+              <div class="benefit-item">
+                <h4>1. Solução Integrada</h4>
+                <p>Os gestores adquirem um pacote completo de despoluição visual e ambiental. A proposta resolve dois
+                  problemas urbanos – a fiação ociosa e o déficit de arborização – através de um modelo inovador de
+                  parceria público-privada.</p>
+              </div>
+              <div class="benefit-item">
+                <h4>2. Flexibilidade Jurídica</h4>
+                <p>O modelo proposto respeita a legislação vigente, caracterizando-se como uma
+                  <strong>CONTRAPARTIDA AMBIENTAL VOLUNTÁRIA</strong> que <strong>PODE SER ADAPTADA</strong> conforme as
+                  <strong>POSSIBILIDADES ORÇAMENTÁRIAS</strong> e as necessidades de cada município.
+                </p>
+              </div>
+              <div class="benefit-item">
+                <h4>3. Legado Concreto</h4>
+                <p>O resultado é duplamente positivo: limpeza imediata dos postes e investimento progressivo em
+                  arborização. Uma ação visível que beneficia a administração pública perante a população.</p>
+              </div>
+              <div class="benefit-item">
+                <h4>4. Alinhamento com Políticas Públicas</h4>
+                <p>A iniciativa está em sintonia com as diretrizes de ESG (Environmental, Social, and Governance), com
+                  os Objetivos de Desenvolvimento Sustentável (ODS) da ONU e com as metas ambientais. É uma ação prática
+                  de política ambiental urbana.</p>
+              </div>
+              <div class="benefit-item">
+                <h4>5. Engajamento Comunitário</h4>
+                <p>Um projeto como este tem grande apelo popular, criando uma narrativa positiva para a gestão
+                  municipal. A população testemunha não apenas a organização da cidade, mas também seu embelezamento e
+                  melhoria ambiental.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-conclusion">
+          <h3>
+            <a href="gestor.html" class="link-gestor" style="text-decoration: none; color: inherit;"
+              aria-label="Ir para página exclusiva para gestores públicos">
+              Um Chamado para uma Nova Gestão Urbana
+            </a>
+          </h3>
+          <p>
+            A Rede Limpa coloca-se como uma parceira estratégica para prefeituras e governos que desejam implementar
+            soluções modernas e sustentáveis. O programa de arborização é <strong>PROPOSTO COMO UMA AÇÃO COMPLEMENTAR E
+              VOLUNTÁRIA</strong>, que <strong>PODERÁ SER IMPLEMENTADA PROGRESSIVAMENTE</strong>, de acordo com a
+            <strong>VIABILIDADE TÉCNICA E ORÇAMENTÁRIA</strong> de cada projeto.
+          </p>
+          <p>
+            A cidade do futuro exige equilíbrio entre desenvolvimento urbano e preservação ambiental. E esse equilíbrio
+            começa com parcerias inovadoras e ações concretas.
+          </p>
+          <p>
+            A pergunta que fica para os gestores públicos é: sua administração está pronta para fazer parte dessa
+            transformação? A Rede Limpa tem a expertise e o <strong>COMPROMISSO COM A SUSTENTABILIDADE</strong>. Juntos,
+            podemos construir cidades mais organizadas e verdes para as futuras gerações.
+          </p>
+          <div class="cta-section">
+            <p><strong>Entre em contato conosco e descubra como transformar a sua cidade através de uma parceria que
+                RESPEITA A LEGISLAÇÃO e entrega resultados concretos.</strong></p>
+            <a href="fabio.html" class="btn btn-primary" aria-label="Fale com nosso consultor de parcerias">Entre em
+              contato</a>
+          </div>
+          <p class="slogan"><strong>Rede Limpa: Limpando o Presente, Plantando o Futuro.</strong></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ACESSÍVEL ===== -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-brand">
+        <a href="home.html" class="footer-logo" aria-label="Página inicial Rede Limpa">
+          <img src="../img/Logo_rede_limpa.png" alt="Logo Rede Limpa">
+        </a>
+        <p class="footer-tagline">
+          <strong>Rede Limpa: Juntos por um futuro sustentável! 🌍✨</strong>
+        </p>
+      </div>
+
+      <!-- Contato -->
+      <div class="footer-column">
+        <section id="contato">
+          <h3 class="footer-title">Contato</h3>
+          <ul class="footer-list">
+            <li><a
+                href="https://wa.me/5567992105051?text=Ol%C3%A1!%20Somos%20da%20equipe%20Rede%20limpa.%0AEm%20que%20posso%20ajudar?"
+                target="_blank" class="footer-link" aria-label="Fale conosco pelo WhatsApp"><i class="fab fa-whatsapp"
+                  aria-hidden="true"></i> WhatsApp</a></li>
+            <li><a href="tel:+55(67)99210-5051" class="footer-link" aria-label="Ligar para (67) 99210-5051"><i
+                  class="fas fa-phone-alt" aria-hidden="true"></i> Telefone: (67) 99210-5051</a></li>
+            <li><a href="mailto:redelimpa_vem@outlook.com" class="footer-link"
+                aria-label="Enviar e-mail para redelimpa_vem@outlook.com"><i class="fas fa-envelope" aria-hidden="true"></i>
+                E-mail: redelimpa_vem@outlook.com</a></li>
+            <li class="footer-address"><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Endereço: Rua Neferson
+              Clair Moraes<br>308 casa 121, Campo Grande MS</li>
+          </ul>
+        </section>
+      </div>
+
+      <!-- Institucional -->
+      <div class="footer-column">
+        <h3 class="footer-title">Institucional</h3>
+        <ul class="footer-list">
+          <li><a href="home.html" class="footer-link"><i class="fas fa-chevron-right" aria-hidden="true"></i> Home</a>
+          </li>
+          <li><a href="#quem-somos" class="footer-link"><i class="fas fa-chevron-right" aria-hidden="true"></i> Quem
+              Somos</a></li>
+          <li><a href="abertura_chamado.html" class="footer-link"><i class="fas fa-chevron-right"
+                aria-hidden="true"></i> Abrir Chamado</a></li>
+          <li><a href="trabalhe_conosco.html" class="footer-link"><i class="fas fa-chevron-right"
+                aria-hidden="true"></i> Trabalhe Conosco</a></li>
+          <li><a href="#contato" class="footer-link"><i class="fas fa-chevron-right" aria-hidden="true"></i> Contato</a>
+          </li>
+          <li><a href="noticias.html" class="footer-link"><i class="fas fa-chevron-right" aria-hidden="true"></i>
+              Notícias</a></li>
+        </ul>
+      </div>
+
+      <!-- Políticas -->
+      <div class="footer-column">
+        <h3 class="footer-title">Políticas</h3>
+        <ul class="footer-list">
+          <li><a href="politica_de_privacidade.html" class="footer-link"><i class="fas fa-chevron-right"
+                aria-hidden="true"></i> Política de Privacidade</a></li>
+          <li><a href="politica_de_cookies.html" class="footer-link"><i class="fas fa-chevron-right"
+                aria-hidden="true"></i> Política de Cookies</a></li>
+          <li><a href="termos_de_uso.html" class="footer-link"><i class="fas fa-chevron-right" aria-hidden="true"></i>
+              Termos de Uso</a></li>
+        </ul>
+      </div>
+
+      <!-- Redes Sociais -->
+      <div class="footer-column">
+        <h3 class="footer-title">Redes Sociais</h3>
+        <div class="social-icons">
+          <a href="#" target="_blank" class="social-link" aria-label="LinkedIn">
+            <img src="../ico/Linkdin.png" alt="LinkedIn">
+          </a>
+          <a href="https://youtube.com/@redelimpa8134?si=TpqjrFKUXVLEd5I2" target="_blank" class="social-link"
+            aria-label="YouTube">
+            <img src="../ico/youtube.png" alt="YouTube">
+          </a>
+          <a href="#" target="_blank" class="social-link" aria-label="Instagram">
+            <img src="../ico/instagram.png" alt="Instagram">
+          </a>
+          <a href="https://wa.me/5567992105051?text=Ol%C3%A1!%20Somos%20da%20equipe%20Rede%20limpa.%0AEm%20que%20posso%20ajudar?"
+            target="_blank" class="social-link" aria-label="WhatsApp">
+            <img src="../ico/whatsapp.png" alt="WhatsApp">
+          </a>
+          <a href="mailto:maguila.capoeira@hotmail.com" target="_blank" class="social-link" aria-label="E-mail">
+            <img src="../ico/E-mail.png.crdownload 1.png" alt="E-mail">
+          </a>
+          <a href="#" target="_blank" class="social-link" aria-label="Facebook">
+            <img src="../ico/facebook.png" alt="Facebook">
+          </a>
+          <a href="#" target="_blank" class="social-link" aria-label="Telegram">
+            <img src="../ico/telegram.png" alt="Telegram">
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="copyright">
+        <p>&copy; 2025 Rede Limpa. Todos os direitos reservados. V.2</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Banner de Cookies acessível -->
+  <div id="cookieBanner" class="cookie-banner" role="dialog" aria-label="Aviso de cookies" aria-live="polite">
+    <p class="cookie-text">Este site utiliza cookies para melhorar sua experiência. Você aceita o uso de cookies?</p>
+    <div class="cookie-buttons">
+      <button id="acceptCookies" class="cookie-btn accept" aria-label="Aceitar todos os cookies">Aceitar</button>
+      <button id="declineCookies" class="cookie-btn decline"
+        aria-label="Recusar cookies não essenciais">Recusar</button>
+    </div>
+  </div>
+
+  <!-- WhatsApp Flutuante acessível -->
+  <a href="https://wa.me/5567992105051?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Rede%20Limpa%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es."
+    class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Fale conosco pelo WhatsApp">
+    <img src="../ico/whatsapp.png" alt="WhatsApp" style="width: 35px; height: 35px;">
+    <span class="whatsapp-tooltip" aria-hidden="true">Fale conosco!</span>
+  </a>
+
+  <script src="js/home.js"></script>
+</body>
+
+</html>

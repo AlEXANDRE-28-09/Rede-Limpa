@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Rede Limpa - Parcerias Institucionais. Fale com Fábio Roger, Gerente de Parcerias Estratégicas, e transforme a infraestrutura urbana da sua cidade">
+  <meta name="keywords" content="Rede Limpa, parcerias, fios ociosos, sustentabilidade, gestão pública">
+  <meta name="author" content="Rede Limpa">
+  <title>Rede Limpa • Parcerias Institucionais</title>
+  <link rel="shortcut icon" href="../img/Logo_rede_limpa.png" type="image/x-icon">
+
+  <!-- Font Awesome para ícones -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- AOS Animation -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <!-- CSS Principal -->
+  <link rel="stylesheet" href="css/fabio.css">
+</head>
+
+<body>
+
+<!-- ===== SKIP LINK PARA ACESSIBILIDADE ===== -->
+<a href="#main-content" class="skip-link">Pular para o conteúdo principal</a>
+
+<!-- ===== HEADER ACESSÍVEL ===== -->
+<header>
+  <div class="header-container">
+    <div class="logo-container">
+      <a href="../home.html" aria-label="Página inicial Rede Limpa">
+        <img src="../img/Logo_rede_limpa.png" alt="Logo Rede Limpa" style="height: 50px; width: auto;">
+      </a>
+    </div>
+
+    <!-- Menu Hamburguer -->
+    <button class="hamburger" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">
+      <span class="line" aria-hidden="true"></span>
+      <span class="line" aria-hidden="true"></span>
+      <span class="line" aria-hidden="true"></span>
+    </button>
+
+    <!-- Menu de Navegação COM ÍCONES -->
+    <nav id="menu" aria-label="Menu principal">
+      <ul class="menu-nav">
+        <li><a href="../home.html" class="nav-link"><i class="fas fa-home" aria-hidden="true"></i> Home</a></li>
+        <li><a href="#quem-somos" class="nav-link"><i class="fas fa-info-circle" aria-hidden="true"></i> Quem Somos</a></li>
+
+        <li class="has-submenu">
+          <a href="#" class="nav-link" id="servicos-link" aria-expanded="false" aria-haspopup="true"><i class="fas fa-cogs" aria-hidden="true"></i> Serviços <i class="fas fa-chevron-down" aria-hidden="true"></i></a>
+          <div class="submenu-container" role="menu" aria-labelledby="servicos-link">
+            <ul class="submenu">
+              <li><a href="#fusao-fibra" role="menuitem"><i class="fas fa-bolt" aria-hidden="true"></i> Fusão de Fibra Óptica</a></li>
+              <li><a href="#manutencao-redes" role="menuitem"><i class="fas fa-network-wired" aria-hidden="true"></i> Manutenção de Redes</a></li>
+              <li><a href="#instalacao-cameras" role="menuitem"><i class="fas fa-video" aria-hidden="true"></i> Instalação de Câmeras VoIP</a></li>
+              <li><a href="#limpeza-cabos" role="menuitem"><i class="fas fa-broom" aria-hidden="true"></i> Limpeza de Cabos Ociosos</a></li>
+            </ul>
+          </div>
+        </li>
+
+        <li><a href="../abertura_chamado.html" class="nav-link"><i class="fas fa-headset" aria-hidden="true"></i> Abrir Chamado</a></li>
+        <li><a href="../trabalhe_conosco.html" class="nav-link"><i class="fas fa-briefcase" aria-hidden="true"></i> Trabalhe conosco</a></li>
+        <li><a href="#contato" class="nav-link"><i class="fas fa-envelope" aria-hidden="true"></i> Contato</a></li>
+        <li><a href="../noticias.html" class="nav-link"><i class="fas fa-newspaper" aria-hidden="true"></i> Notícia</a></li>
+        <li><a href="../nossos_parceiros.html" class="nav-link"><i class="fas fa-handshake" aria-hidden="true"></i> Nossos Parceiros</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main-content">
+
+  <!-- HERO SECTION -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-content" data-aos="fade-up">
+      <div class="hero-badge">
+        <i class="fas fa-recycle" aria-hidden="true"></i> SUSTENTABILIDADE E ORGANIZAÇÃO URBANA
+      </div>
+      <h1 id="hero-title">Transforme sua cidade com a <span>Rede Limpa</span></h1>
+      <p>Retirada de fios e fibras inutilizados dos postes de energia, eliminando poluição visual e promovendo segurança
+        nas vias públicas</p>
+    </div>
+  </section>
+
+  <div class="container">
+    <!-- PROBLEMA E SOLUÇÃO -->
+    <div class="problem-section" data-aos="fade-up" id="quem-somos">
+      <h2 class="problem-title">O problema que ninguém vê, mas todos sentem</h2>
+      <div class="problem-grid">
+        <div class="problem-text">
+          <p>Você já viu postes de energia cheios de fios soltos, cabos caídos e redes bagunçadas? Isso é poluição
+            visual, e vai além da estética: <strong>causa acidentes, atrapalha a manutenção das concessionárias e deixa
+              a cidade feia.</strong></p>
+          <p>Empresas de telecomunicações instalam fios e fibras nos postes, mas muitas vezes abandonam cabos velhos e
+            inutilizados. O resultado? <strong>Risco de choques, curto-circuitos, acidentes com pedestres e
+              veículos.</strong></p>
+          <div class="problem-stats">
+            <div class="stat-item">
+              <div class="stat-number" aria-label="Mais de 15 anos de experiência">+15 anos</div>
+              <div>de experiência do fundador</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number" aria-label="100 por cento do material reciclado">100%</div>
+              <div>material reciclado</div>
+            </div>
+          </div>
+        </div>
+        <div class="problem-icon" aria-hidden="true">
+          <i class="fas fa-tower-cell" style="color: var(--primary-blue);"></i>
+        </div>
+      </div>
+    </div>
+
+    <!-- NOSSA HISTÓRIA -->
+    <div class="how-work" data-aos="fade-up">
+      <h2 class="how-title">Nossa História</h2>
+      <div style="max-width: 900px; margin: 0 auto; text-align: center;">
+        <p style="font-size: 1.1rem; margin-bottom: 1.5rem;">
+          A <strong>Rede Limpa</strong> nasceu em <strong>19 de maio de 2022</strong> em Campo Grande - MS, mas sua
+          história começou muito antes.
+          Seu fundador, <strong>Francisco Vilar Marcondes</strong>, com 15 anos de experiência em telecomunicações na
+          Etelge(Net), Telemont (Oi) e Telefonica Vivo,
+          percebeu que as empresas apenas instalavam fios sem se preocupar com os problemas causados por cabos soltos e
+          abandonados.
+        </p>
+        <p style="font-size: 1.1rem;">
+          Com o objetivo de <strong>resolver esses problemas e oferecer suporte técnico às operadoras, provedores,
+            concessionárias de energia e prefeituras</strong>,
+          nasceu a Rede Limpa. Todo material retirado é enviado de volta para a indústria e transformado em
+          matéria-prima novamente.
+          <strong>🌍 Sustentabilidade em primeiro lugar!</strong>
+        </p>
+      </div>
+    </div>
+
+    <!-- O QUE FAZEMOS -->
+    <h2 class="services-title" data-aos="fade-up">O que fazemos</h2>
+    <p class="services-subtitle" data-aos="fade-up">Soluções completas para uma cidade mais limpa e segura</p>
+
+    <div class="services-grid">
+      <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+        <div class="service-icon" aria-hidden="true"><i class="fas fa-cut"></i></div>
+        <h3>Retirada de Fios Ociosos</h3>
+        <p>Remoção de cabos e fibras inutilizados dos postes de energia, eliminando riscos de acidentes</p>
+      </div>
+      <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+        <div class="service-icon" aria-hidden="true"><i class="fas fa-chalkboard-user"></i></div>
+        <h3>Organização de Redes</h3>
+        <p>Padronização e arrumação dos cabos ativos, facilitando manutenções futuras</p>
+      </div>
+      <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+        <div class="service-icon" aria-hidden="true"><i class="fas fa-recycle"></i></div>
+        <h3>Destinação Sustentável</h3>
+        <p>Todo material retirado é reciclado e transformado em nova matéria-prima</p>
+      </div>
+      <div class="service-card" data-aos="fade-up" data-aos-delay="400">
+        <div class="service-icon" aria-hidden="true"><i class="fas fa-chart-line"></i></div>
+        <h3>Manutenção Preventiva</h3>
+        <p>Planos de acompanhamento para garantir que a organização seja mantida ao longo do tempo</p>
+      </div>
+    </div>
+
+    <!-- COMO TRABALHAMOS -->
+    <div class="how-work" data-aos="fade-up">
+      <h2 class="how-title">Como trabalhamos</h2>
+      <div class="timeline">
+        <div class="timeline-step">
+          <div class="step-number" aria-label="Passo 1">1</div>
+          <h4>Diagnóstico Inicial</h4>
+          <p>Inspeção detalhada para mapear os postes mais problemáticos</p>
+        </div>
+        <div class="timeline-step">
+          <div class="step-number" aria-label="Passo 2">2</div>
+          <h4>Planejamento Estratégico</h4>
+          <p>Cronograma de ações em parceria com a prefeitura e operadoras</p>
+        </div>
+        <div class="timeline-step">
+          <div class="step-number" aria-label="Passo 3">3</div>
+          <h4>Execução dos Serviços</h4>
+          <p>Limpeza, organização e eliminação de fios ociosos com segurança</p>
+        </div>
+        <div class="timeline-step">
+          <div class="step-number" aria-label="Passo 4">4</div>
+          <h4>Manutenção Preventiva</h4>
+          <p>Acompanhamento contínuo para manter a organização</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- BENEFÍCIOS PARA O MUNICÍPIO -->
+    <h2 class="services-title" data-aos="fade-up">Benefícios para sua cidade</h2>
+    <div class="benefits-grid">
+      <div class="benefit-card" data-aos="fade-up" data-aos-delay="100">
+        <div class="benefit-icon" aria-hidden="true">🏙️</div>
+        <h3>Menos Poluição Visual</h3>
+        <p>Cidade mais bonita e agradável para moradores e turistas</p>
+      </div>
+      <div class="benefit-card" data-aos="fade-up" data-aos-delay="200">
+        <div class="benefit-icon" aria-hidden="true">⚠️</div>
+        <h3>Mais Segurança</h3>
+        <p>Redução de acidentes causados por fios caídos e choques elétricos</p>
+      </div>
+      <div class="benefit-card" data-aos="fade-up" data-aos-delay="300">
+        <div class="benefit-icon" aria-hidden="true">♻️</div>
+        <h3>Sustentabilidade</h3>
+        <p>Material reciclado e destinado corretamente</p>
+      </div>
+      <div class="benefit-card" data-aos="fade-up" data-aos-delay="400">
+        <div class="benefit-icon" aria-hidden="true">📈</div>
+        <h3>Valorização Imobiliária</h3>
+        <p>Ambiente urbano organizado atrai investimentos</p>
+      </div>
+    </div>
+
+    <!-- SEÇÃO DO NEGOCIADOR - FÁBIO ROGER -->
+    <div class="negotiator-section" data-aos="fade-up" id="negociador">
+      <div class="negotiator-content">
+        <div class="negotiator-info">
+          <div class="negotiator-badge">
+            <i class="fas fa-handshake" aria-hidden="true"></i> SEU NEGOCIADOR EXCLUSIVO
+          </div>
+          <h2>Fale com quem entende do assunto</h2>
+          <div class="negotiator-name">Fábio Roger</div>
+          <div class="negotiator-role">
+            <i class="fas fa-briefcase" aria-hidden="true"></i> Gerente de Parcerias Estratégicas
+          </div>
+          <p style="color: rgba(255,255,255,0.9); margin: 1rem 0;">
+            Fábio conhece profundamente o trabalho da Rede Limpa e está pronto para apresentar
+            uma proposta personalizada para seu município. <strong>Agende uma conversa</strong> e entenda
+            como podemos transformar a infraestrutura urbana da sua cidade com segurança, organização e
+            sustentabilidade.
+          </p>
+          <div class="contact-buttons">
+            <a href="https://wa.me/5567991557647?text=Ol%C3%A1%20F%C3%A1bio!%20Vi%20a%20p%C3%A1gina%20de%20parcerias%20da%20Rede%20Limpa%20e%20gostaria%20de%20saber%20mais%20sobre%20como%20voc%C3%AAs%20podem%20ajudar%20nosso%20munic%C3%ADpio%20com%20a%20retirada%20de%20fios%20ociosos."
+              target="_blank" class="btn-whatsapp" aria-label="Falar com Fábio Roger pelo WhatsApp">
+              <i class="fab fa-whatsapp fa-lg" aria-hidden="true"></i> Chamar no WhatsApp
+            </a>
+            <a href="tel:+5567991557647" class="btn-call" aria-label="Ligar para Fábio Roger (67) 99155-7647">
+              <i class="fas fa-phone-alt" aria-hidden="true"></i> (67) 99155-7647
+            </a>
+          </div>
+        </div>
+        <div class="negotiator-avatar">
+          <div class="avatar-circle">
+            <img src="../img/Fabio_Roger.png" alt="Fábio Roger - Gerente de Parcerias Estratégicas da Rede Limpa">
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FORMULÁRIO DE CONTATO -->
+  <div class="form-section" data-aos="fade-up">
+    <h3 class="form-title">Solicitar uma proposta</h3>
+    <p class="form-subtitle">Preencha o formulário e Fábio entrará em contato em até 24 horas</p>
+
+    <form action="https://formsubmit.co/maguila.capoeira@hotmail.com" method="POST" aria-label="Formulário para solicitar proposta de parceria">
+      <input type="hidden" name="_cc" value="redelimpavem@gmail.com">
+      <input type="hidden" name="_next" value="sucesso.html">
+      <input type="hidden" name="_subject" value="NOVA PROPOSTA - Limpeza de Fios em Postes">
+
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+        <div class="form-group">
+          <label for="nome"><i class="fas fa-user" aria-hidden="true"></i> Nome completo</label>
+          <input type="text" id="nome" name="nome" placeholder="Seu nome" required aria-required="true">
+        </div>
+        <div class="form-group">
+          <label for="cargo"><i class="fas fa-building" aria-hidden="true"></i> Cargo/Instituição</label>
+          <input type="text" id="cargo" name="cargo" placeholder="Prefeitura, Secretaria, etc" required aria-required="true">
+        </div>
+      </div>
+
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+        <div class="form-group">
+          <label for="email"><i class="fas fa-envelope" aria-hidden="true"></i> E-mail</label>
+          <input type="email" id="email" name="email" placeholder="seu@email.com" required aria-required="true">
+        </div>
+        <div class="form-group">
+          <label for="telefone"><i class="fas fa-phone" aria-hidden="true"></i> Telefone</label>
+          <input type="tel" id="telefone" name="telefone" placeholder="(67) 99999-9999" required aria-required="true">
+        </div>
+      </div>
+
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+        <div class="form-group">
+          <label for="estado"><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Estado</label>
+          <select id="estado" name="estado" required aria-required="true">
+            <option value="">Selecione</option>
+            <option>MS</option>
+            <option>SP</option>
+            <option>RJ</option>
+            <option>MG</option>
+            <option>PR</option>
+            <option>RS</option>
+            <option>SC</option>
+            <option>BA</option>
+            <option>PE</option>
+            <option>CE</option>
+            <option>GO</option>
+            <option>DF</option>
+            <option>MT</option>
+            <option>AM</option>
+            <option>PA</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="municipio"><i class="fas fa-city" aria-hidden="true"></i> Município</label>
+          <input type="text" id="municipio" name="municipio" placeholder="Sua cidade" required aria-required="true">
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="tipo_parceria"><i class="fas fa-tag" aria-hidden="true"></i> Tipo de parceria</label>
+        <select id="tipo_parceria" name="tipo_parceria" required aria-required="true">
+          <option value="">Selecione uma opção</option>
+          <option value="prefeitura">🏛️ Prefeitura Municipal</option>
+          <option value="concessionaria">⚡ Concessionária de Energia</option>
+          <option value="operadora">📡 Operadora de Telecom</option>
+          <option value="provedor">🌐 Provedor de Internet</option>
+          <option value="consorcio">🤝 Consórcio Intermunicipal</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="mensagem"><i class="fas fa-comment" aria-hidden="true"></i> Conte-nos sobre a situação atual</label>
+        <textarea id="mensagem" name="mensagem" rows="4"
+          placeholder="Descreva como está a situação dos fios e cabos nos postes da sua cidade..." required aria-required="true"></textarea>
+      </div>
+
+      <button type="submit" class="btn-submit" aria-label="Enviar solicitação de proposta">
+        <i class="fas fa-paper-plane" aria-hidden="true"></i> Solicitar Proposta
+      </button>
+    </form>
+  </div>
+</main>
+
+<!-- ===== FOOTER ACESSÍVEL ===== -->
+<footer id="contato">
+  <div class="footer-container">
+    <div class="footer-brand">
+      <a href="../home.html" class="footer-logo" aria-label="Página inicial Rede Limpa">
+        <img src="../img/Logo_rede_limpa.png" alt="Logo Rede Limpa">
+      </a>
+      <p class="footer-tagline">
+        <strong>Rede Limpa: Juntos por um futuro sustentável! 🌍✨</strong>
+      </p>
+    </div>
+
+    <!-- Contato -->
+    <div class="footer-column">
+      <h3 class="footer-title" id="contato-footer">Contato</h3>
+      <ul class="footer-list" aria-labelledby="contato-footer">
+        <li><a href="https://wa.me/5567992105051?text=Ol%C3%A1!%20Somos%20da%20equipe%20Rede%20limpa.%0AEm%20que%20posso%20ajudar?" target="_blank" class="footer-link" aria-label="Fale conosco pelo WhatsApp"><i class="fab fa-whatsapp" aria-hidden="true"></i> WhatsApp</a></li>
+        <li><a href="tel:+55(67)99210-5051" class="footer-link" aria-label="Ligar para (67) 99210-5051"><i class="fas fa-phone-alt" aria-hidden="true"></i> Telefone: (67) 99210-5051</a></li>
+        <li><a href="mailto:contato@redelimp.com" class="footer-link" aria-label="Enviar e-mail para contato@redelimp.com"><i class="fas fa-envelope" aria-hidden="true"></i> E-mail: contato@redelimp.com</a></li>
+        <li class="footer-address"><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Endereço: Rua Neferson Clair Moraes<br>308 casa 121, Campo Grande MS</li>
+      </ul>
+    </div>
+
+    <!-- Institucional -->
+    <div class="footer-column">
+      <h3 class="footer-title">Institucional</h3>
+      <ul class="footer-list">
+        <li><a href="../home.html" class="footer-link"><i class="fas fa-chevron-right" aria-hidden="true"></i> Home</a></li>
+        <li><a href="#quem-somos" class="footer-link"><i class="fas fa-chevron-right" aria-hidden="true"></i> Quem Somos</a></li>
+        <li><a href="../abertura_chamado.html" class="footer-link"><i class="fas fa-chevron-right" aria-hidden="true"></i> Abrir Chamado</a></li>
+        <li><a href="../trabalhe_conosco.html" class="footer-link"><i class="fas fa-chevron-right" aria-hidden="true"></i> Trabalhe Conosco</a></li>
+        <li><a href="#contato" class="footer-link"><i class="fas fa-chevron-right" aria-hidden="true"></i> Contato</a></li>
+        <li><a href="../noticias.html" class="footer-link"><i class="fas fa-chevron-right" aria-hidden="true"></i> Notícias</a></li>
+      </ul>
+    </div>
+
+    <!-- Políticas -->
+    <div class="footer-column">
+      <h3 class="footer-title">Políticas</h3>
+      <ul class="footer-list">
+        <li><a href="../politica_de_privacidade.html" class="footer-link"><i class="fas fa-chevron-right" aria-hidden="true"></i> Política de Privacidade</a></li>
+        <li><a href="../politica_de_cookies.html" class="footer-link"><i class="fas fa-chevron-right" aria-hidden="true"></i> Política de Cookies</a></li>
+        <li><a href="../termos_de_uso.html" class="footer-link"><i class="fas fa-chevron-right" aria-hidden="true"></i> Termos de Uso</a></li>
+      </ul>
+    </div>
+
+    <!-- Redes Sociais -->
+    <div class="footer-column">
+      <h3 class="footer-title">Redes Sociais</h3>
+      <div class="social-icons">
+        <a href="#" target="_blank" class="social-link" aria-label="LinkedIn"><img src="../ico/Linkdin.png" alt="LinkedIn"></a>
+        <a href="https://youtube.com/@redelimpa8134?si=TpqjrFKUXVLEd5I2" target="_blank" class="social-link" aria-label="YouTube"><img src="../ico/youtube.png" alt="YouTube"></a>
+        <a href="#" target="_blank" class="social-link" aria-label="Instagram"><img src="../ico/instagram.png" alt="Instagram"></a>
+        <a href="https://wa.me/5567992105051?text=Ol%C3%A1!%20Somos%20da%20equipe%20Rede%20limpa.%0AEm%20que%20posso%20ajudar?" target="_blank" class="social-link" aria-label="WhatsApp"><img src="../ico/whatsapp.png" alt="WhatsApp"></a>
+        <a href="mailto:maguila.capoeira@hotmail.com" target="_blank" class="social-link" aria-label="E-mail"><img src="../ico/E-mail.png.crdownload 1.png" alt="E-mail"></a>
+        <a href="#" target="_blank" class="social-link" aria-label="Facebook"><img src="../ico/facebook.png" alt="Facebook"></a>
+        <a href="#" target="_blank" class="social-link" aria-label="Telegram"><img src="../ico/telegram.png" alt="Telegram"></a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="copyright">
+      <p>&copy; 2025 Rede Limpa. Todos os direitos reservados. V.2</p>
+    </div>
+  </div>
+</footer>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script src="js/fabio.js"></script>
+
+</body>
+
+</html>

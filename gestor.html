@@ -1,0 +1,1324 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Rede Limpa | Solução para gestores públicos - Lei Estadual MS 6.310/2024</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300..700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        /* ===== ESTILOS (MESMOS DO ORIGINAL - SEM ALTERAÇÕES VISUAIS) ===== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            color: #1e2a32;
+            background-color: #ffffff;
+            line-height: 1.5;
+        }
+
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        :root {
+            --azul-escuro: #023882;
+            --azul-claro: #0a4a9e;
+            --verde: #2e7d32;
+            --verde-claro: #4caf50;
+            --branco: #ffffff;
+            --cinza-claro: #f5f7fa;
+            --cinza: #5a6e5d;
+            --cinza-borda: #e0e0e0;
+            --sombra: 0 20px 35px -10px rgba(0, 0, 0, 0.1);
+            --transicao: all 0.3s ease;
+        }
+
+        /* ===== MELHORIA DE ACESSIBILIDADE: FOCO VISÍVEL ===== */
+        a:focus, button:focus, input:focus, select:focus, textarea:focus {
+            outline: 3px solid #ffb74d;
+            outline-offset: 2px;
+            background-color: rgba(255, 183, 77, 0.1);
+        }
+
+        /* Skip link - escondido visualmente, mas visível ao receber foco */
+        .skip-link {
+            position: absolute;
+            top: -40px;
+            left: 0;
+            background: var(--azul-escuro);
+            color: white;
+            padding: 8px 12px;
+            text-decoration: none;
+            z-index: 9999;
+            font-weight: 600;
+            border-radius: 0 0 8px 0;
+        }
+        .skip-link:focus {
+            top: 0;
+            outline: none;
+        }
+
+        h1, h2, h3, h4 {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 700;
+            line-height: 1.2;
+        }
+
+        h1 { font-size: 3rem; margin-bottom: 1rem; }
+        h2 { font-size: 2rem; margin-bottom: 1rem; }
+        
+        @media (max-width: 768px) {
+            h1 { font-size: 2rem; }
+            h2 { font-size: 1.5rem; }
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 12px 28px;
+            border-radius: 40px;
+            font-weight: 600;
+            transition: var(--transicao);
+            cursor: pointer;
+            border: none;
+            font-size: 1rem;
+            text-decoration: none;
+        }
+        .btn-primary {
+            background-color: var(--verde);
+            color: var(--branco);
+        }
+        .btn-primary:hover {
+            background-color: #1b5e20;
+            transform: translateY(-2px);
+            box-shadow: var(--sombra);
+        }
+        .btn-outline {
+            border: 2px solid var(--branco);
+            background: transparent;
+            color: var(--branco);
+        }
+        .btn-outline:hover {
+            background: var(--branco);
+            color: var(--azul-escuro);
+        }
+        .btn-outline-dark {
+            border: 2px solid var(--azul-escuro);
+            background: transparent;
+            color: var(--azul-escuro);
+        }
+        .btn-outline-dark:hover {
+            background: var(--azul-escuro);
+            color: var(--branco);
+        }
+
+        /* Destaque da Lei */
+        .lei-destaque {
+            background: linear-gradient(135deg, #1a5c0e 0%, #2e7d32 100%);
+            border-radius: 20px;
+            padding: 24px 32px;
+            margin: 32px 0;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        .lei-info {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        .lei-info i {
+            font-size: 3rem;
+            color: #ffb74d;
+        }
+        .lei-texto h4 {
+            color: var(--branco);
+            margin-bottom: 8px;
+            font-size: 1.2rem;
+        }
+        .lei-texto p {
+            color: rgba(255,255,255,0.9);
+            margin: 0;
+        }
+        .lei-numero {
+            background: rgba(255,255,255,0.2);
+            padding: 12px 24px;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 1.1rem;
+            color: var(--branco);
+        }
+        @media (max-width: 768px) {
+            .lei-destaque { flex-direction: column; text-align: center; }
+            .lei-info { justify-content: center; }
+        }
+
+        /* ===== HEADER (MESMO DO ORIGINAL) ===== */
+        header {
+            background: var(--azul-escuro);
+            box-shadow: var(--sombra);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            padding: 16px 0;
+        }
+        .header-container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo-container {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            flex-shrink: 0;
+        }
+        .logo-container a {
+            display: flex;
+            align-items: center;
+        }
+        .logo-container img {
+            height: 50px;
+            width: auto;
+            filter: brightness(0) invert(1);
+        }
+        .logo-text {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--branco);
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        nav {
+            flex: 1;
+            display: flex;
+            justify-content: flex-end;
+        }
+        .menu-nav {
+            display: flex;
+            gap: 20px;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+        .menu-nav li {
+            list-style: none;
+        }
+        .menu-nav a {
+            font-weight: 500;
+            color: var(--branco);
+            text-decoration: none;
+            transition: var(--transicao);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.95rem;
+            white-space: nowrap;
+        }
+        .menu-nav a:hover, .menu-nav a.active {
+            color: var(--verde-claro);
+        }
+        
+        .hamburger {
+            display: none;
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 10px;
+            z-index: 1001;
+        }
+        .line {
+            width: 25px;
+            height: 3px;
+            background: var(--branco);
+            margin: 5px 0;
+            transition: var(--transicao);
+            display: block;
+        }
+        
+        .has-submenu {
+            position: relative;
+        }
+        .submenu-container {
+            position: absolute;
+            top: 100%;
+            left: 0;
+            background: var(--branco);
+            min-width: 250px;
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(-10px);
+            transition: var(--transicao);
+            border-radius: 10px;
+            box-shadow: var(--sombra);
+            z-index: 10;
+        }
+        .has-submenu:hover .submenu-container,
+        .has-submenu:focus-within .submenu-container {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+        .submenu {
+            list-style: none;
+            padding: 10px 0;
+            margin: 0;
+        }
+        .submenu li a {
+            color: #1e2a32;
+            padding: 10px 20px;
+            display: block;
+            font-size: 0.9rem;
+            white-space: nowrap;
+        }
+        .submenu li a:hover {
+            background: var(--cinza-claro);
+            padding-left: 25px;
+            color: var(--azul-escuro);
+        }
+        
+        @media (max-width: 1080px) {
+            .hamburger {
+                display: block;
+            }
+            nav {
+                position: static;
+            }
+            .menu-nav {
+                display: none;
+                position: fixed;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100vh;
+                background: var(--azul-escuro);
+                flex-direction: column;
+                padding: 80px 24px 24px;
+                gap: 20px;
+                z-index: 1000;
+                overflow-y: auto;
+            }
+            .menu-nav.active {
+                display: flex;
+            }
+            .menu-nav a {
+                white-space: normal;
+            }
+            .has-submenu .submenu-container {
+                position: static;
+                background: rgba(255,255,255,0.1);
+                box-shadow: none;
+                opacity: 1;
+                visibility: visible;
+                transform: none;
+                display: none;
+                margin-top: 10px;
+            }
+            .has-submenu.active .submenu-container {
+                display: block;
+            }
+            .submenu li a {
+                color: var(--branco);
+                padding-left: 30px;
+                white-space: normal;
+            }
+            .submenu li a:hover {
+                background: rgba(255,255,255,0.2);
+                color: var(--branco);
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .logo-text {
+                font-size: 1.1rem;
+            }
+            .logo-container img {
+                height: 40px;
+            }
+        }
+
+        /* ===== HERO ===== */
+        .hero {
+            background: linear-gradient(135deg, var(--azul-escuro) 0%, var(--azul-claro) 100%);
+            color: var(--branco);
+            padding: 80px 0;
+            position: relative;
+            overflow: hidden;
+        }
+        .hero-container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 60px;
+            position: relative;
+            z-index: 2;
+        }
+        .hero-content {
+            flex: 1;
+        }
+        .hero-badge {
+            background: rgba(255,255,255,0.2);
+            backdrop-filter: blur(4px);
+            display: inline-block;
+            padding: 6px 14px;
+            border-radius: 40px;
+            font-size: 0.8rem;
+            margin-bottom: 24px;
+        }
+        .highlight {
+            color: #ffb74d;
+        }
+        .hero-buttons {
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+            margin-top: 32px;
+        }
+        
+        .hero-mascote {
+            flex: 0.9;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .postinho-container {
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .postinho-avatar {
+            position: relative;
+            cursor: pointer;
+        }
+        .postinho-img {
+            max-width: 280px;
+            width: 100%;
+            filter: drop-shadow(0 15px 25px rgba(0,0,0,0.25));
+            transition: var(--transicao);
+            animation: float 3s ease-in-out infinite;
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-12px); }
+        }
+        .speech-bubble {
+            position: absolute;
+            top: -120px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: var(--branco);
+            border-radius: 28px;
+            padding: 16px 24px;
+            min-width: 280px;
+            max-width: 350px;
+            width: max-content;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+            z-index: 10;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+        }
+        .speech-bubble.show {
+            opacity: 1;
+            visibility: visible;
+            animation: bubblePop 0.5s ease-out;
+        }
+        @keyframes bubblePop {
+            0% { opacity: 0; transform: translateX(-50%) scale(0.7); }
+            50% { transform: translateX(-50%) scale(1.05); }
+            100% { opacity: 1; transform: translateX(-50%) scale(1); }
+        }
+        .bubble-tail {
+            position: absolute;
+            bottom: -14px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 0;
+            height: 0;
+            border-left: 14px solid transparent;
+            border-right: 14px solid transparent;
+            border-top: 14px solid var(--branco);
+        }
+        .typing-wrapper {
+            display: flex;
+            align-items: center;
+            gap: 2px;
+            flex-wrap: wrap;
+        }
+        .typing-text {
+            font-size: 1rem;
+            color: #1e2a32;
+            font-weight: 500;
+        }
+        .typing-cursor {
+            display: inline-block;
+            width: 3px;
+            height: 1.2rem;
+            background-color: var(--azul-escuro);
+            animation: blink 0.8s infinite;
+            border-radius: 2px;
+        }
+        @keyframes blink {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0; }
+        }
+        @keyframes talk {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            25% { transform: translateY(-4px) rotate(-3deg); }
+            75% { transform: translateY(-4px) rotate(3deg); }
+        }
+        .postinho-img.talking {
+            animation: float 3s ease-in-out infinite, talk 0.3s ease-in-out infinite;
+        }
+        
+        @media (max-width: 1024px) {
+            .hero-container { 
+                flex-direction: column; 
+                text-align: center; 
+            }
+            .hero-buttons { 
+                justify-content: center; 
+            }
+            .hero-mascote { 
+                order: -1; 
+            }
+            .postinho-img { 
+                max-width: 220px; 
+            }
+            .speech-bubble { 
+                min-width: 240px; 
+                top: -100px; 
+            }
+        }
+        @media (max-width: 640px) {
+            .speech-bubble { 
+                min-width: 200px; 
+                padding: 10px 16px; 
+                top: -90px; 
+            }
+            .typing-text { 
+                font-size: 0.85rem; 
+            }
+        }
+
+        /* Benefícios */
+        .beneficios {
+            padding: 80px 0;
+            background: var(--cinza-claro);
+            text-align: center;
+        }
+        .beneficios-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 32px;
+            margin-top: 48px;
+        }
+        .card {
+            background: var(--branco);
+            padding: 32px 24px;
+            border-radius: 24px;
+            transition: var(--transicao);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+        }
+        .card:hover { transform: translateY(-6px); box-shadow: var(--sombra); }
+        .card i { font-size: 2.5rem; color: var(--verde); margin-bottom: 20px; }
+
+        .prova-social {
+            padding: 80px 0;
+            background: var(--branco);
+            text-align: center;
+        }
+        .depoimentos {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 32px;
+            margin-top: 48px;
+        }
+        .depoimento {
+            background: var(--cinza-claro);
+            padding: 32px;
+            border-radius: 24px;
+            text-align: left;
+            font-style: italic;
+        }
+
+        .secao-lei {
+            padding: 60px 0;
+            background: linear-gradient(135deg, #e8f0e8 0%, #f0f4f0 100%);
+        }
+        .grid-lei {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: start;
+        }
+        .artigos-lei {
+            background: var(--branco);
+            border-radius: 24px;
+            padding: 32px;
+            box-shadow: var(--sombra);
+        }
+        .artigos-lei h3 {
+            color: var(--azul-escuro);
+            margin-bottom: 24px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .artigo {
+            margin-bottom: 24px;
+            padding-bottom: 16px;
+            border-bottom: 1px solid var(--cinza-borda);
+        }
+        .artigo:last-child {
+            border-bottom: none;
+        }
+        .artigo strong {
+            color: var(--verde);
+            font-size: 1.1rem;
+        }
+        .sancoes {
+            background: var(--azul-escuro);
+            border-radius: 24px;
+            padding: 32px;
+            color: var(--branco);
+        }
+        .sancoes h3 {
+            color: var(--branco);
+            margin-bottom: 24px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .sancoes ul {
+            list-style: none;
+        }
+        .sancoes li {
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .sancoes li i {
+            color: #ffb74d;
+            width: 24px;
+        }
+        @media (max-width: 992px) {
+            .grid-lei { grid-template-columns: 1fr; gap: 30px; }
+        }
+
+        /* Formulário */
+        .formulario {
+            padding: 80px 0;
+            background: linear-gradient(135deg, var(--azul-escuro) 0%, var(--azul-claro) 100%);
+            color: var(--branco);
+        }
+        .form-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+        .form-card {
+            background: var(--branco);
+            padding: 40px;
+            border-radius: 32px;
+            color: #1e2a32;
+            box-shadow: var(--sombra);
+        }
+        .form-group { margin-bottom: 20px; }
+        label { display: block; margin-bottom: 8px; font-weight: 600; }
+        input, select, textarea {
+            width: 100%;
+            padding: 12px 16px;
+            border: 1px solid #ccc;
+            border-radius: 12px;
+            font-family: 'Inter', sans-serif;
+            transition: var(--transicao);
+        }
+        input:focus, select:focus, textarea:focus {
+            outline: none;
+            border-color: var(--verde);
+            box-shadow: 0 0 0 3px rgba(46,125,50,0.1);
+        }
+        .btn-submit {
+            width: 100%;
+            background: var(--verde);
+            color: var(--branco);
+            padding: 14px;
+            border: none;
+            border-radius: 40px;
+            font-weight: 700;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: var(--transicao);
+        }
+        .btn-submit:hover { background: #1b5e20; transform: translateY(-2px); }
+        @media (max-width: 768px) { .form-grid { grid-template-columns: 1fr; } }
+
+        .selo-garantia {
+            display: flex;
+            justify-content: center;
+            gap: 24px;
+            margin-top: 32px;
+            flex-wrap: wrap;
+        }
+        .selo-garantia span {
+            background: rgba(255,255,255,0.15);
+            padding: 6px 14px;
+            border-radius: 40px;
+            font-size: 0.8rem;
+        }
+        .cta-urgente {
+            background: #ffb74d;
+            color: #023882;
+            padding: 10px 20px;
+            border-radius: 20px;
+            font-weight: bold;
+            display: inline-block;
+            margin-top: 15px;
+        }
+
+        /* Footer (mesmo original) */
+        footer {
+            background: var(--azul-escuro);
+            color: #ccc;
+            padding: 60px 0 20px;
+        }
+        .footer-container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 24px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 48px;
+        }
+        .footer-brand img {
+            width: 80px;
+            filter: brightness(0) invert(1);
+            margin-bottom: 16px;
+        }
+        .footer-brand p {
+            color: rgba(255,255,255,0.8);
+        }
+        .footer-item h3 {
+            margin-bottom: 20px;
+            font-size: 1.2rem;
+            position: relative;
+            display: inline-block;
+            color: var(--branco);
+        }
+        .footer-item h3:after {
+            content: '';
+            position: absolute;
+            bottom: -8px;
+            left: 0;
+            width: 40px;
+            height: 3px;
+            background: var(--verde);
+        }
+        .footer-item ul {
+            list-style: none;
+        }
+        .footer-item ul li {
+            margin-bottom: 12px;
+        }
+        .footer-item ul li a {
+            color: var(--cinza-claro);
+            text-decoration: none;
+            transition: var(--transicao);
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .footer-item ul li a:hover {
+            color: var(--verde-claro);
+            transform: translateX(5px);
+        }
+        .social-icons {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+        .social-icons a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 50%;
+            color: var(--branco);
+            transition: var(--transicao);
+        }
+        .social-icons a:hover {
+            background: var(--verde);
+            transform: translateY(-3px);
+        }
+        .footer-bottom {
+            text-align: center;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            font-size: 0.8rem;
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 20px 24px 0;
+        }
+        @media (max-width: 768px) {
+            .footer-container {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+            .footer-item h3:after {
+                left: 50%;
+                transform: translateX(-50%);
+            }
+            .social-icons {
+                justify-content: center;
+            }
+        }
+
+        /* WhatsApp flutuante */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background-color: #25D366;
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+            transition: all 0.3s ease;
+            z-index: 1000;
+            text-decoration: none;
+            animation: pulse-whatsapp 2s infinite;
+        }
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+            background-color: #128C7E;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+        }
+        .whatsapp-float i {
+            font-size: 2.2rem;
+        }
+        .whatsapp-tooltip {
+            position: absolute;
+            right: 70px;
+            background: #1e2a32;
+            color: white;
+            padding: 6px 12px;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            font-weight: 500;
+            white-space: nowrap;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s ease;
+            font-family: 'Inter', sans-serif;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+        }
+        .whatsapp-float:hover .whatsapp-tooltip {
+            opacity: 1;
+            visibility: visible;
+            right: 75px;
+        }
+        @keyframes pulse-whatsapp {
+            0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.5); }
+            70% { box-shadow: 0 0 0 15px rgba(37, 211, 102, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+        }
+        @media (max-width: 768px) {
+            .whatsapp-float { bottom: 20px; right: 20px; width: 50px; height: 50px; }
+            .whatsapp-float i { font-size: 1.8rem; }
+            .whatsapp-tooltip { display: none; }
+        }
+    </style>
+</head>
+<body>
+
+<!-- ===== SKIP LINK ===== -->
+<a href="#main-content" class="skip-link">Pular para o conteúdo principal</a>
+
+<!-- ===== HEADER ACESSÍVEL ===== -->
+<header>
+    <div class="header-container">
+        <div class="logo-container">
+            <a href="home.html" aria-label="Página inicial Rede Limpa">
+                <img src="img/Logo_rede_limpa.png" alt="Logo Rede Limpa">
+            </a>
+            <span class="logo-text" aria-hidden="true">Rede Limpa</span>
+        </div>
+
+        <!-- Menu Hamburguer com ARIA -->
+        <button class="hamburger" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">
+            <span class="line" aria-hidden="true"></span>
+            <span class="line" aria-hidden="true"></span>
+            <span class="line" aria-hidden="true"></span>
+        </button>
+
+        <!-- Menu de Navegação com ARIA -->
+        <nav id="menu" aria-label="Menu principal">
+            <ul class="menu-nav">
+                <li><a href="home.html" class="nav-link"><i class="fas fa-home" aria-hidden="true"></i> Home</a></li>
+                <li><a href="#quem-somos" class="nav-link"><i class="fas fa-info-circle" aria-hidden="true"></i> Quem Somos</a></li>
+
+                <li class="has-submenu">
+                    <a href="#" class="nav-link" id="servicos-link" aria-expanded="false" aria-haspopup="true"><i class="fas fa-cogs" aria-hidden="true"></i> Serviços <i class="fas fa-chevron-down" aria-hidden="true"></i></a>
+                    <div class="submenu-container" role="menu" aria-labelledby="servicos-link">
+                        <ul class="submenu">
+                            <li><a href="#fusao-fibra" role="menuitem"><i class="fas fa-bolt" aria-hidden="true"></i> Fusão de Fibra Óptica</a></li>
+                            <li><a href="#manutencao-redes" role="menuitem"><i class="fas fa-network-wired" aria-hidden="true"></i> Manutenção de Redes</a></li>
+                            <li><a href="#instalacao-cameras" role="menuitem"><i class="fas fa-video" aria-hidden="true"></i> Instalação de Câmeras VoIP</a></li>
+                            <li><a href="#limpeza-cabos" role="menuitem"><i class="fas fa-broom" aria-hidden="true"></i> Limpeza de Cabos Ociosos</a></li>
+                        </ul>
+                    </div>
+                </li>
+
+                <li><a href="abertura_chamado.html" class="nav-link"><i class="fas fa-headset" aria-hidden="true"></i> Abrir Chamado</a></li>
+                <li><a href="trabalhe_conosco.html" class="nav-link"><i class="fas fa-briefcase" aria-hidden="true"></i> Trabalhe conosco</a></li>
+                <li><a href="#contato" class="nav-link"><i class="fas fa-envelope" aria-hidden="true"></i> Contato</a></li>
+                <li><a href="noticias.html" class="nav-link"><i class="fas fa-newspaper" aria-hidden="true"></i> Notícia</a></li>
+                <li><a href="nossos_parceiros.html" class="nav-link"><i class="fas fa-handshake" aria-hidden="true"></i> Nossos Parceiros</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main id="main-content">
+    <!-- Hero com Postinho animado (acessível) -->
+    <section class="hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <div class="hero-badge"><i class="fas fa-gavel" aria-hidden="true"></i> Lei Estadual MS nº 6.310/2024 - EM VIGOR</div>
+                <h1>Agora é <span class="highlight">lei em Mato Grosso do Sul</span>: operadoras <span class="highlight">precisam retirar fios inativos</span> dos postes</h1>
+                <p>Sancionada pelo Governador Eduardo Riedel em 19 de setembro de 2024, a Lei nº 6.310 obriga empresas de telecomunicação a removerem cabos e equipamentos inativados. A Rede Limpa executa o serviço com tecnologia, segurança e sustentabilidade.</p>
+                <div class="hero-buttons">
+                    <a href="#form-solicitacao" class="btn btn-primary"><i class="fas fa-leaf" aria-hidden="true"></i> Solicitar diagnóstico gratuito</a>
+                    <a href="#conheca-lei" class="btn btn-outline">Conheça a Lei</a>
+                </div>
+                <div class="selo-garantia">
+                    <span><i class="fas fa-check-circle" aria-hidden="true"></i> Lei em vigor desde set/2024</span>
+                    <span><i class="fas fa-gavel" aria-hidden="true"></i> Sanções do CDC</span>
+                    <span><i class="fas fa-recycle" aria-hidden="true"></i> Reciclagem certificada</span>
+                </div>
+            </div>
+            <div class="hero-mascote">
+                <div class="postinho-container">
+                    <!-- Balão com aria-live para leitor de tela -->
+                    <div class="speech-bubble" id="speechBubble" aria-live="polite" aria-atomic="true">
+                        <div class="bubble-tail" aria-hidden="true"></div>
+                        <div class="typing-wrapper">
+                            <span class="typing-text" id="typingText"></span>
+                            <span class="typing-cursor" aria-hidden="true"></span>
+                        </div>
+                    </div>
+                    <div class="postinho-avatar" id="postinhoAvatar">
+                        <img src="img/postinho.png" alt="Postinho, mascote da Rede Limpa" class="postinho-img" id="postinhoImg">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DESTAQUE DA LEI -->
+    <div class="container">
+        <div class="lei-destaque">
+            <div class="lei-info">
+                <i class="fas fa-balance-scale" aria-hidden="true"></i>
+                <div class="lei-texto">
+                    <h4>Lei Estadual nº 6.310/2024 - Publicada no DOE-MS em 20/09/2024</h4>
+                    <p>Obriga as prestadoras de serviços de telecomunicação a removerem todo o cabeamento inativado após o cancelamento do serviço, sob pena de sanções.</p>
+                </div>
+            </div>
+            <div class="lei-numero">
+                <i class="fas fa-calendar-alt" aria-hidden="true"></i> Em vigor desde 20/09/2024
+            </div>
+        </div>
+    </div>
+
+    <!-- SEÇÃO DA LEI COMPLETA -->
+    <section id="conheca-lei" class="secao-lei">
+        <div class="container">
+            <div class="grid-lei">
+                <div class="artigos-lei">
+                    <h3><i class="fas fa-file-alt" style="color: var(--verde);" aria-hidden="true"></i> O que diz a Lei Estadual MS nº 6.310/2024</h3>
+                    
+                    <div class="artigo">
+                        <strong>Art. 1º</strong>
+                        <p>As empresas prestadoras de serviços de telecomunicação, após o cancelamento do serviço, ficam obrigadas a remover todos os equipamentos e fios inativados, no mesmo prazo estabelecido para retirada do decodificador, conforme Resolução nº 488/2007 da Anatel.</p>
+                    </div>
+                    
+                    <div class="artigo">
+                        <strong>Art. 2º</strong>
+                        <p>O descumprimento do disposto nesta Lei sujeitará os infratores à aplicação das sanções previstas nos artigos 56 e 57 da Lei Federal nº 8.078/1990 (Código de Defesa do Consumidor).</p>
+                    </div>
+                    
+                    <div class="artigo">
+                        <strong>Art. 3º</strong>
+                        <p>Esta Lei entra em vigor na data de sua publicação.</p>
+                    </div>
+                    
+                    <p style="margin-top: 20px; font-size: 0.85rem; color: var(--cinza);"><i class="fas fa-user-check" aria-hidden="true"></i> <strong>Autor:</strong> Deputado Estadual Roberto Hashioka<br>
+                    <strong>Sancionada por:</strong> Governador Eduardo Corrêa Riedel</p>
+                </div>
+                
+                <div class="sancoes">
+                    <h3><i class="fas fa-exclamation-triangle" aria-hidden="true"></i> Sanções para quem descumprir</h3>
+                    <p style="margin-bottom: 20px;">Base legal: Artigos 56 e 57 do Código de Defesa do Consumidor</p>
+                    <ul>
+                        <li><i class="fas fa-dollar-sign" aria-hidden="true"></i> Multa</li>
+                        <li><i class="fas fa-box-open" aria-hidden="true"></i> Apreensão do produto</li>
+                        <li><i class="fas fa-trash-alt" aria-hidden="true"></i> Inutilização do produto</li>
+                        <li><i class="fas fa-ban" aria-hidden="true"></i> Proibição de fabricação</li>
+                        <li><i class="fas fa-pause-circle" aria-hidden="true"></i> Suspensão de fornecimento</li>
+                        <li><i class="fas fa-building" aria-hidden="true"></i> Suspensão temporária de atividade</li>
+                        <li><i class="fas fa-file-signature" aria-hidden="true"></i> Revogação de concessão</li>
+                        <li><i class="fas fa-lock" aria-hidden="true"></i> Cassação de licença</li>
+                        <li><i class="fas fa-tools" aria-hidden="true"></i> Interdição de estabelecimento</li>
+                        <li><i class="fas fa-chart-line" aria-hidden="true"></i> Intervenção administrativa</li>
+                        <li><i class="fas fa-ad" aria-hidden="true"></i> Imposição de contrapropaganda</li>
+                    </ul>
+                    <p style="margin-top: 20px; font-size: 0.85rem; border-top: 1px solid rgba(255,255,255,0.2); padding-top: 15px;"><i class="fas fa-info-circle" aria-hidden="true"></i> A multa será aplicada conforme a gravidade da infração, considerando os benefícios obtidos pela empresa infratora.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefícios -->
+    <section id="beneficios" class="beneficios">
+        <div class="container">
+            <h2>Benefícios para a sua gestão</h2>
+            <p>Com a Lei 6.310/2024, sua cidade tem respaldo legal para exigir a retirada dos fios inativos</p>
+            <div class="beneficios-grid">
+                <div class="card"><i class="fas fa-shield-alt" aria-hidden="true"></i><h3>Segurança Jurídica</h3><p>A lei estadual respalda a fiscalização e aplicação de penalidades às operadoras que descumprem.</p></div>
+                <div class="card"><i class="fas fa-eye" aria-hidden="true"></i><h3>Fim da Poluição Visual</h3><p>Acabe com os "emaranhados" de fios que poluem a paisagem urbana.</p></div>
+                <div class="card"><i class="fas fa-tree" aria-hidden="true"></i><h3>Sustentabilidade</h3><p>Todo material retirado é reciclado e transformado em nova matéria-prima.</p></div>
+                <div class="card"><i class="fas fa-chart-line" aria-hidden="true"></i><h3>Marketing Positivo</h3><p>Selo "Cidade Limpa e Verde" para sua gestão.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Prova social -->
+    <section class="prova-social">
+        <div class="container">
+            <h2>A lei já está em vigor</h2>
+            <div class="depoimentos">
+                <div class="depoimento"><i class="fas fa-quote-left" style="color: #2e7d32; font-size: 2rem; opacity: 0.5;" aria-hidden="true"></i><p>"A lei, que entrou em vigor, vai contribuir para que a troca ocorra sem custo para os proprietários de prédios e residências, além de facilitar uma nova instalação."</p><p style="margin-top: 16px;"><strong>— Deputado Roberto Hashioka</strong><br>Autor da Lei 6.310/2024</p></div>
+                <div class="depoimento"><i class="fas fa-quote-left" style="color: #2e7d32; font-size: 2rem; opacity: 0.5;" aria-hidden="true"></i><p>"Chega de 'maçaroca' de fios! A cidade não pode ficar refém dessa poluição visual que ainda causa acidentes. A lei precisa ser fiscalizada."</p><p style="margin-top: 16px;"><strong>— Vereador Landmark Rios</strong><br>Campo Grande</p></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Formulário com ARIA -->
+    <section id="form-solicitacao" class="formulario">
+        <div class="container form-grid">
+            <div>
+                <h2>Diagnóstico gratuito – com base na Lei 6.310/2024</h2>
+                <p>Preencha o formulário ao lado e nossa equipe entrará em contato para agendar uma vistoria técnica no seu município. A Rede Limpa atua em conformidade com a legislação estadual.</p>
+                <ul style="margin-top: 24px; list-style: none;">
+                    <li><i class="fas fa-check-circle" style="color: #4caf50;" aria-hidden="true"></i> Relatório fotográfico dos pontos críticos</li>
+                    <li><i class="fas fa-check-circle" style="color: #4caf50;" aria-hidden="true"></i> Estimativa de cabos por operadora</li>
+                    <li><i class="fas fa-check-circle" style="color: #4caf50;" aria-hidden="true"></i> Fundamentação legal com base na Lei 6.310/2024</li>
+                </ul>
+                <div class="cta-urgente">⏳ Últimas vagas para diagnóstico gratuito neste mês</div>
+            </div>
+            <div class="form-card">
+                <form action="https://formsubmit.co/seu-email@dominio.com" method="POST" aria-label="Formulário de diagnóstico gratuito">
+                    <input type="hidden" name="_next" value="https://redelimpa.net.br/obrigado">
+                    <input type="hidden" name="_captcha" value="false">
+                    <div class="form-group">
+                        <label for="nome">Nome Completo *</label>
+                        <input type="text" id="nome" name="nome" placeholder="Seu nome" required aria-required="true">
+                    </div>
+                    <div class="form-group">
+                        <label for="cargo">Cargo *</label>
+                        <input type="text" id="cargo" name="cargo" placeholder="Prefeito, Secretário, Assessor..." required aria-required="true">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">E-mail Institucional *</label>
+                        <input type="email" id="email" name="email" placeholder="prefeito@cidade.com.br" required aria-required="true">
+                    </div>
+                    <div class="form-group">
+                        <label for="telefone">Telefone com WhatsApp *</label>
+                        <input type="tel" id="telefone" name="telefone" placeholder="(67) 99155-7647" required aria-required="true">
+                    </div>
+                    <div class="form-group">
+                        <label for="cidade">Município/Estado *</label>
+                        <input type="text" id="cidade" name="cidade" placeholder="Campo Grande - MS" required aria-required="true">
+                    </div>
+                    <div class="form-group">
+                        <label for="postes_criticos">Quantos postes críticos a cidade possui? (estimativa)</label>
+                        <input type="number" id="postes_criticos" name="postes_criticos" placeholder="Ex: 150">
+                    </div>
+                    <div class="form-group">
+                        <label for="problema">Principal problema atual</label>
+                        <select id="problema" name="problema">
+                            <option value="">Selecione...</option>
+                            <option>Risco de incêndio / curto</option>
+                            <option>Poluição visual excessiva</option>
+                            <option>Queda de cabos sobre a via</option>
+                            <option>Operadoras não retiram seus fios</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn-submit"><i class="fas fa-paper-plane" aria-hidden="true"></i> Solicitar diagnóstico gratuito</button>
+                </form>
+                <p style="font-size: 0.75rem; margin-top: 16px; text-align: center;">*A Rede Limpa atua em conformidade com a Lei Estadual nº 6.310/2024.</p>
+            </div>
+        </div>
+    </section>
+</main>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+    <div class="footer-container">
+        <div class="footer-brand">
+            <img src="img/Logo_rede_limpa.png" alt="Rede Limpa">
+            <p><strong>Rede Limpa: Juntos por um futuro sustentável! 🌍✨</strong></p>
+        </div>
+        <div class="footer-item">
+            <h3><i class="fas fa-phone-alt" aria-hidden="true"></i> Contato</h3>
+            <ul>
+                <li><a href="https://wa.me/5567991557647" target="_blank"><i class="fab fa-whatsapp" aria-hidden="true"></i> WhatsApp (67) 99155-7647</a></li>
+                <li><a href="tel:+55(67)99210-5051"><i class="fas fa-phone" aria-hidden="true"></i> Telefone: (67) 99210-5051</a></li>
+                <li><a href="mailto:contato@redelimpa.net.br"><i class="fas fa-envelope" aria-hidden="true"></i> E-mail: contato@redelimpa.net.br</a></li>
+                <li><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Rua Neferson Clair Moraes, 308 casa 121, Campo Grande MS</li>
+            </ul>
+        </div>
+        <div class="footer-item">
+            <h3><i class="fas fa-building" aria-hidden="true"></i> Institucional</h3>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="#quem-somos">Quem Somos</a></li>
+                <li><a href="#servicos">Serviços</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </div>
+        <div class="footer-item">
+            <h3><i class="fas fa-shield-alt" aria-hidden="true"></i> Políticas</h3>
+            <ul>
+                <li><a href="politica_de_privacidade.html">Política de Privacidade</a></li>
+                <li><a href="politica_de_cookies.html">Política de Cookies</a></li>
+                <li><a href="termos_de_uso.html">Termos de Uso</a></li>
+            </ul>
+        </div>
+        <div class="footer-item">
+            <h3><i class="fas fa-share-alt" aria-hidden="true"></i> Redes Sociais</h3>
+            <div class="social-icons">
+                <a href="#" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
+                <a href="https://www.youtube.com/@redelimpanet-br843" target="_blank" aria-label="YouTube"><i class="fab fa-youtube" aria-hidden="true"></i></a>
+                <a href="#" target="_blank" aria-label="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+                <a href="https://wa.me/5567991557647" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp" aria-hidden="true"></i></a>
+                <a href="mailto:contato@redelimpa.net.br" target="_blank" aria-label="E-mail"><i class="fas fa-envelope" aria-hidden="true"></i></a>
+                <a href="#" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+                <a href="#" target="_blank" aria-label="Telegram"><i class="fab fa-telegram-plane" aria-hidden="true"></i></a>
+            </div>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2025 Rede Limpa. Todos os direitos reservados. | CNPJ: 45.116.599/0001-03</p>
+    </div>
+</footer>
+
+<!-- BOTÃO WHATSAPP FLUTUANTE ACESSÍVEL -->
+<a href="https://wa.me/5567991557647?text=Olá!%20Vi%20o%20site%20da%20Rede%20Limpa%20e%20gostaria%20de%20mais%20informações%20sobre%20a%20Lei%206310/2024%20e%20os%20serviços%20para%20gestores." 
+   class="whatsapp-float" 
+   target="_blank" 
+   rel="noopener noreferrer"
+   aria-label="Fale conosco pelo WhatsApp">
+    <i class="fab fa-whatsapp" aria-hidden="true"></i>
+    <span class="whatsapp-tooltip" aria-hidden="true">Fale conosco!</span>
+</a>
+
+<script>
+    // Menu mobile e ARIA
+    const menuToggle = document.getElementById('menuToggle');
+    const menuNav = document.querySelector('.menu-nav');
+    const submenuTriggers = document.querySelectorAll('.has-submenu > .nav-link');
+
+    if (menuToggle && menuNav) {
+        menuToggle.addEventListener('click', () => {
+            const expanded = menuToggle.getAttribute('aria-expanded') === 'true' ? false : true;
+            menuToggle.setAttribute('aria-expanded', expanded);
+            menuToggle.classList.toggle('active');
+            menuNav.classList.toggle('active');
+            
+            const lines = document.querySelectorAll('.line');
+            if (menuNav.classList.contains('active')) {
+                lines[0].style.transform = 'rotate(45deg) translate(5px, 5px)';
+                lines[1].style.opacity = '0';
+                lines[2].style.transform = 'rotate(-45deg) translate(7px, -6px)';
+                document.body.style.overflow = 'hidden';
+            } else {
+                lines[0].style.transform = 'none';
+                lines[1].style.opacity = '1';
+                lines[2].style.transform = 'none';
+                document.body.style.overflow = '';
+            }
+        });
+    }
+
+    // Submenu mobile e ARIA
+    submenuTriggers.forEach(trigger => {
+        trigger.addEventListener('click', (e) => {
+            if (window.innerWidth <= 1080) {
+                e.preventDefault();
+                const parent = trigger.parentElement;
+                const expanded = trigger.getAttribute('aria-expanded') === 'true' ? false : true;
+                trigger.setAttribute('aria-expanded', expanded);
+                parent.classList.toggle('active');
+            }
+        });
+    });
+
+    // Fechar menu ao clicar em link
+    document.querySelectorAll('.nav-link').forEach(link => {
+        link.addEventListener('click', (e) => {
+            if (window.innerWidth <= 1080 && !link.parentElement.classList.contains('has-submenu')) {
+                if (menuNav) menuNav.classList.remove('active');
+                if (menuToggle) {
+                    menuToggle.classList.remove('active');
+                    menuToggle.setAttribute('aria-expanded', 'false');
+                }
+                document.body.style.overflow = '';
+                const lines = document.querySelectorAll('.line');
+                lines[0].style.transform = 'none';
+                lines[1].style.opacity = '1';
+                lines[2].style.transform = 'none';
+            }
+        });
+    });
+
+    // ===== POSTINHO ANIMADO =====
+    const texts = [
+        "Olá, gestor! A Lei 6.310/2024 está em vigor desde setembro de 2024! 🌱",
+        "As operadoras são obrigadas por lei a retirar fios inativos dos postes.",
+        "Quer um diagnóstico gratuito do primeiro bairro? Clique no botão laranja.",
+        "Nossos técnicos são certificados NR-10 e NR-35. Segurança em primeiro lugar.",
+        "Ajude sua cidade a cumprir a lei e acabar com a 'maçaroca' de fios!"
+    ];
+    const typingSpeed = 50;
+    const displayTime = 4000;
+    const pauseBetweenTexts = 2000;
+    let textIndex = 0;
+    let currentTimeout = null;
+    const typingTextElement = document.getElementById("typingText");
+    const speechBubbleElement = document.getElementById("speechBubble");
+    const postinhoImg = document.getElementById("postinhoImg");
+
+    function typeText(text, callback) {
+        let index = 0;
+        typingTextElement.textContent = "";
+        speechBubbleElement.classList.add('show');
+        if (postinhoImg) postinhoImg.classList.add('talking');
+        function type() {
+            if (index < text.length) {
+                typingTextElement.textContent += text[index];
+                index++;
+                setTimeout(type, typingSpeed);
+            } else {
+                currentTimeout = setTimeout(() => {
+                    speechBubbleElement.classList.remove('show');
+                    if (postinhoImg) postinhoImg.classList.remove('talking');
+                    setTimeout(callback, pauseBetweenTexts);
+                }, displayTime);
+            }
+        }
+        type();
+    }
+
+    function startTextSequence() {
+        if (currentTimeout) clearTimeout(currentTimeout);
+        typeText(texts[textIndex], () => {
+            textIndex = (textIndex + 1) % texts.length;
+            startTextSequence();
+        });
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+        setTimeout(startTextSequence, 1000);
+    });
+
+    // Clique no Postinho
+    if (postinhoImg) {
+        postinhoImg.style.cursor = "pointer";
+        postinhoImg.addEventListener('click', () => {
+            const randomMessages = [
+                "A Lei 6.310/2024 é estadual e está em vigor!",
+                "Quer saber se sua cidade já está aplicando a lei?",
+                "As sanções incluem multa e até cassação de licença!",
+                "Vamos fazer uma vistoria gratuita no seu município?"
+            ];
+            const randomMsg = randomMessages[Math.floor(Math.random() * randomMessages.length)];
+            if (currentTimeout) clearTimeout(currentTimeout);
+            let idx = 0;
+            typingTextElement.textContent = "";
+            speechBubbleElement.classList.add('show');
+            if (postinhoImg) postinhoImg.classList.add('talking');
+            function typeCustom() {
+                if (idx < randomMsg.length) {
+                    typingTextElement.textContent += randomMsg[idx];
+                    idx++;
+                    setTimeout(typeCustom, typingSpeed);
+                } else {
+                    currentTimeout = setTimeout(() => {
+                        speechBubbleElement.classList.remove('show');
+                        if (postinhoImg) postinhoImg.classList.remove('talking');
+                        setTimeout(startTextSequence, 1000);
+                    }, 3500);
+                }
+            }
+            typeCustom();
+        });
+    }
+
+    // Máscara de telefone
+    const telefone = document.getElementById('telefone');
+    if (telefone) {
+        telefone.addEventListener('input', function(e) {
+            let value = e.target.value.replace(/\D/g, '');
+            if (value.length > 10) value = value.replace(/^(\d{2})(\d{5})(\d{4})/, '($1) $2-$3');
+            else if (value.length > 5) value = value.replace(/^(\d{2})(\d{4})(\d{0,4})/, '($1) $2-$3');
+            else if (value.length > 2) value = value.replace(/^(\d{2})(\d{0,5})/, '($1) $2');
+            else if (value.length > 0) value = value.replace(/^(\d*)/, '($1');
+            e.target.value = value;
+        });
+    }
+
+    // Smooth scroll para links internos
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function(e) {
+            const targetId = this.getAttribute('href');
+            if (targetId === '#') return;
+            const targetElement = document.querySelector(targetId);
+            if (targetElement) {
+                e.preventDefault();
+                targetElement.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+        });
+    });
+</script>
+</body>
+</html>

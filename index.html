@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Rede Limpa - Bem-vindo! Especialistas em organização de infraestrutura urbana e sustentabilidade">
+  <meta name="keywords" content="Rede Limpa, sustentabilidade, telecomunicações, fios ociosos">
+  <meta name="author" content="Rede Limpa">
+  <link rel="shortcut icon" href="../img/Logo_rede_limpa.png" type="image/x-icon">
+  <title>Rede Limpa | Bem-vindo</title>
+  <meta http-equiv="refresh" content="80;url=home.html">
+  <link rel="stylesheet" href="css/capa.css">
+  <script>
+    // Redireciona para home.html se a tela for maior que 768px
+    if (window.innerWidth > 768) {
+      window.location.href = "home.html";
+    }
+  </script>
+</head>
+
+<body>
+
+<!-- ===== SKIP LINK PARA ACESSIBILIDADE ===== -->
+<a href="#main-content" class="skip-link">Pular para o conteúdo principal</a>
+
+<!-- ===== HEADER ACESSÍVEL ===== -->
+<div class="faixa-header">
+  <button id="menuToggle" class="hamburger" aria-label="Abrir menu" aria-expanded="false">
+    <span class="line" aria-hidden="true"></span>
+    <span class="line" aria-hidden="true"></span>
+    <span class="line" aria-hidden="true"></span>
+  </button>
+  <nav id="menu" aria-label="Menu principal">
+    <ul class="menu1">
+      <li><a href="home.html">Home</a></li>
+      <li><a href="#quem-somos">Quem Somos</a></li>
+      <li class="has-submenu">
+        <a href="#" class="nav-link" id="servicos-link" aria-expanded="false" aria-haspopup="true">Serviços</a>
+        <div class="submenu-container" role="menu" aria-labelledby="servicos-link">
+          <ul class="submenu">
+            <li><a href="#fusao-fibra" role="menuitem">Fusão de Fibra Óptica</a></li>
+            <li><a href="#manutencao-redes" role="menuitem">Manutenção de Redes</a></li>
+            <li><a href="#instalacao-cameras" role="menuitem">Instalação de Câmeras VoIP</a></li>
+            <li><a href="#limpeza-cabos" role="menuitem">Limpeza de Cabos Ociosos</a></li>
+          </ul>
+        </div>
+      </li>
+      <li><a href="abertura_chamado.html">Abrir Chamado</a></li>
+      <li><a href="trabalhe_conosco.html">Trabalhe conosco</a></li>
+      <li><a href="#contato">Contato</a></li>
+      <li><a href="noticias.html">Notícia</a></li>
+      <li><a href="nossos_parceiros.html">Nossos Parceiros</a></li>
+    </ul>
+  </nav>
+</div>
+
+<main id="main-content">
+  <div class="container">
+    <h1>Bem-vindo à</h1>
+    <br>
+    <a href="home.html" aria-label="Ir para página inicial">
+      <img src="../img/Logo_rede_limpa.png" alt="Logo Rede Limpa - Ícone" class="icon">
+    </a>
+    <div class="logo">
+      <img src="../img/Logo-P-azul.jpg" alt="Logo Rede Limpa - Azul" class="logo-img">
+    </div>
+  </div>
+  <div class="qrcoude">
+    <a href="home.html" aria-label="Ir para página inicial - Nos conheça">
+      <img src="../img/logo-azul.jpg" alt="Nos conheça - Clique para saber mais sobre a Rede Limpa" class="nos_conheça">
+    </a>
+    <a href="abertura_chamado.html" aria-label="Abrir chamado de suporte">
+      <img src="../img/abrir_chamado.png" alt="QR Code para abrir chamado - Aponte a câmera ou clique" class="qr_coude">
+    </a>
+  </div>
+</main>
+
+<script src="js/capa.js"></script>
+<script>
+  function goToHome() {
+    window.location.href = "home.html";
+  }
+  setTimeout(() => {
+    goToHome();
+  }, 30000);
+</script>
+
+</body>
+
+</html>

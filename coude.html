@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <meta name="description" content="Ferramenta gratuita para gerar QR Code personalizado da Rede Limpa. Crie QR Codes para links, textos e informações.">
+  <title>Rede Limpa • Gerador de QR Code</title>
+  <link rel="shortcut icon" href="../img/Logo_rede_limpa.png" type="image/x-icon">
+  <!-- Google Fonts e Font Awesome -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <!-- QR Code Library -->
+  <script src="https://cdn.jsdelivr.net/npm/qrcodejs@1.0.0/qrcode.min.js"></script>
+  <link rel="stylesheet" href="css/coude.css">
+</head>
+<body>
+
+<!-- ===== SKIP LINK PARA ACESSIBILIDADE ===== -->
+<a href="#main-content" class="skip-link">Pular para o conteúdo principal</a>
+
+<!-- ===== HEADER (MESMO DA HOME) ===== -->
+<header>
+  <div class="header-container">
+    <div class="logo-container">
+      <a href="../home.html" aria-label="Página inicial Rede Limpa">
+        <img src="../img/Logo_rede_limpa.png" alt="Rede Limpa">
+      </a>
+    </div>
+
+    <!-- Menu Hamburguer (canto direito) -->
+    <button class="hamburger" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">
+      <span class="line" aria-hidden="true"></span>
+      <span class="line" aria-hidden="true"></span>
+      <span class="line" aria-hidden="true"></span>
+    </button>
+
+    <!-- Menu de Navegação -->
+    <nav id="menu" aria-label="Menu principal">
+      <ul class="menu-nav">
+        <li><a href="../home.html" class="nav-link"><i class="fas fa-home" aria-hidden="true"></i> Home</a></li>
+        <li><a href="../home.html#quem-somos" class="nav-link"><i class="fas fa-info-circle" aria-hidden="true"></i> Quem Somos</a></li>
+
+        <li class="has-submenu">
+          <a href="#" class="nav-link" id="servicos-link" aria-expanded="false" aria-haspopup="true"><i class="fas fa-cogs" aria-hidden="true"></i> Serviços <i class="fas fa-chevron-down" aria-hidden="true"></i></a>
+          <div class="submenu-container" role="menu" aria-labelledby="servicos-link">
+            <ul class="submenu">
+              <li><a href="../home.html#fusao-fibra" role="menuitem"><i class="fas fa-bolt" aria-hidden="true"></i> Fusão de Fibra Óptica</a></li>
+              <li><a href="../home.html#manutencao-redes" role="menuitem"><i class="fas fa-network-wired" aria-hidden="true"></i> Manutenção de Redes</a></li>
+              <li><a href="../home.html#instalacao-cameras" role="menuitem"><i class="fas fa-video" aria-hidden="true"></i> Instalação de Câmeras VoIP</a></li>
+              <li><a href="../home.html#limpeza-cabos" role="menuitem"><i class="fas fa-broom" aria-hidden="true"></i> Limpeza de Cabos Ociosos</a></li>
+              <li><a href="../pesquisa/pesquisa.html" role="menuitem"><i class="fas fa-chart-simple" aria-hidden="true"></i> Pesquisa</a></li>
+            </ul>
+          </div>
+        </li>
+
+        <li><a href="../abertura_chamado.html" class="nav-link"><i class="fas fa-headset" aria-hidden="true"></i> Abrir Chamado</a></li>
+        <li><a href="../trabalhe_conosco.html" class="nav-link"><i class="fas fa-briefcase" aria-hidden="true"></i> Trabalhe conosco</a></li>
+        <li><a href="../home.html#contato" class="nav-link"><i class="fas fa-envelope" aria-hidden="true"></i> Contato</a></li>
+        <li><a href="../noticias.html" class="nav-link"><i class="fas fa-newspaper" aria-hidden="true"></i> Notícia</a></li>
+        <li><a href="../nossos_parceiros.html" class="nav-link"><i class="fas fa-handshake" aria-hidden="true"></i> Nossos Parceiros</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main-content">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>📱 Gerador de QR Code</h1>
+      <p>Crie QR Codes personalizados para compartilhar links, textos e informações. Ideal para divulgação da Rede Limpa.</p>
+    </div>
+  </section>
+
+  <!-- FERRAMENTA QR CODE -->
+  <section class="qrcode-section">
+    <div class="container">
+      <div class="qrcode-wrapper">
+        <div class="qrcode-form">
+          <div class="form-header">
+            <i class="fas fa-qrcode"></i>
+            <h2>O que você quer codificar?</h2>
+            <p>Digite um texto, URL ou qualquer informação que deseja transformar em QR Code.</p>
+          </div>
+
+          <div class="input-group">
+            <label for="qrText"><i class="fas fa-link"></i> Conteúdo do QR Code</label>
+            <input type="text" id="qrText" placeholder="Ex: https://redelimpa.net.br ou WhatsApp: (67) 99210-5051" value="https://redelimpa.net.br">
+            <small>Digite o link, texto ou informações que deseja codificar</small>
+          </div>
+
+          <div class="input-group">
+            <label for="qrSize"><i class="fas fa-expand"></i> Tamanho do QR Code</label>
+            <select id="qrSize">
+              <option value="150">Pequeno (150x150)</option>
+              <option value="200" selected>Médio (200x200)</option>
+              <option value="250">Grande (250x250)</option>
+              <option value="300">Extra Grande (300x300)</option>
+            </select>
+          </div>
+
+          <div class="input-group">
+            <label for="qrColor"><i class="fas fa-palette"></i> Cor do QR Code</label>
+            <input type="color" id="qrColor" value="#023882">
+            <span class="color-hint">Cor padrão Rede Limpa (azul #023882)</span>
+          </div>
+
+          <div class="input-group">
+            <label for="qrBgColor"><i class="fas fa-fill-drip"></i> Cor de fundo</label>
+            <input type="color" id="qrBgColor" value="#FFFFFF">
+          </div>
+
+          <div class="button-group">
+            <button id="generateBtn" class="btn btn-primary"><i class="fas fa-qrcode"></i> Gerar QR Code</button>
+            <button id="downloadBtn" class="btn btn-secondary" disabled><i class="fas fa-download"></i> Baixar PNG</button>
+            <button id="clearBtn" class="btn btn-outline"><i class="fas fa-trash-alt"></i> Limpar</button>
+          </div>
+        </div>
+
+        <div class="qrcode-preview">
+          <div class="preview-card">
+            <h3><i class="fas fa-eye"></i> Visualização</h3>
+            <div id="qrcodeContainer" class="qrcode-container"></div>
+            <div class="qrcode-actions">
+              <button id="shareBtn" class="btn btn-outline" disabled><i class="fas fa-share-alt"></i> Compartilhar</button>
+              <button id="printBtn" class="btn btn-outline" disabled><i class="fas fa-print"></i> Imprimir</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="info-section">
+        <h3><i class="fas fa-lightbulb"></i> Dicas de uso</h3>
+        <div class="tips-grid">
+          <div class="tip-card">
+            <i class="fas fa-globe"></i>
+            <h4>Links rápidos</h4>
+            <p>Gere QR Code para seu site, redes sociais ou página de chamados</p>
+          </div>
+          <div class="tip-card">
+            <i class="fab fa-whatsapp"></i>
+            <h4>Contato direto</h4>
+            <p>Crie QR Code com seu número de WhatsApp para atendimento rápido</p>
+          </div>
+          <div class="tip-card">
+            <i class="fas fa-tag"></i>
+            <h4>Informações técnicas</h4>
+            <p>Compartilhe especificações de serviços ou documentos</p>
+          </div>
+          <div class="tip-card">
+            <i class="fas fa-print"></i>
+            <h4>Materiais impressos</h4>
+            <p>Use em cartões, panfletos, adesivos e crachás</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ===== FOOTER (MESMO DA HOME) ===== -->
+<footer>
+  <div class="footer-container">
+    <div class="footer-brand">
+      <a href="../home.html" class="footer-logo" aria-label="Página inicial Rede Limpa">
+        <img src="../img/Logo_rede_limpa.png" alt="Logo Rede Limpa">
+      </a>
+      <p class="footer-tagline"><strong>Rede Limpa: Juntos por um futuro sustentável! 🌍✨</strong></p>
+    </div>
+
+    <div class="footer-column">
+      <h3 class="footer-title">Contato</h3>
+      <ul class="footer-list">
+        <li><a href="https://wa.me/5567992105051" target="_blank" class="footer-link"><i class="fab fa-whatsapp" aria-hidden="true"></i> WhatsApp</a></li>
+        <li><a href="tel:+55(67)99210-5051" class="footer-link"><i class="fas fa-phone-alt" aria-hidden="true"></i> (67) 99210-5051</a></li>
+        <li><a href="mailto:contato@redelimp.com" class="footer-link"><i class="fas fa-envelope" aria-hidden="true"></i> contato@redelimp.com</a></li>
+        <li class="footer-address"><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Rua Neferson Clair Moraes, 308 casa 121, Campo Grande MS</li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h3 class="footer-title">Institucional</h3>
+      <ul class="footer-list">
+        <li><a href="../home.html" class="footer-link">Home</a></li>
+        <li><a href="../home.html#quem-somos" class="footer-link">Quem Somos</a></li>
+        <li><a href="../abertura_chamado.html" class="footer-link">Abrir Chamado</a></li>
+        <li><a href="../trabalhe_conosco.html" class="footer-link">Trabalhe Conosco</a></li>
+        <li><a href="../noticias.html" class="footer-link">Notícias</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h3 class="footer-title">Políticas</h3>
+      <ul class="footer-list">
+        <li><a href="../politica_de_privacidade.html" class="footer-link">Política de Privacidade</a></li>
+        <li><a href="../politica_de_cookies.html" class="footer-link">Política de Cookies</a></li>
+        <li><a href="../termos_de_uso.html" class="footer-link">Termos de Uso</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h3 class="footer-title">Redes Sociais</h3>
+      <div class="social-icons">
+        <a href="#" target="_blank" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
+        <a href="https://youtube.com/@redelimpa8134" target="_blank" class="social-link" aria-label="YouTube"><i class="fab fa-youtube" aria-hidden="true"></i></a>
+        <a href="#" target="_blank" class="social-link" aria-label="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+        <a href="https://wa.me/5567992105051" target="_blank" class="social-link" aria-label="WhatsApp"><i class="fab fa-whatsapp" aria-hidden="true"></i></a>
+        <a href="mailto:contato@redelimp.com" target="_blank" class="social-link" aria-label="E-mail"><i class="fas fa-envelope" aria-hidden="true"></i></a>
+        <a href="#" target="_blank" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+        <a href="#" target="_blank" class="social-link" aria-label="Telegram"><i class="fab fa-telegram-plane" aria-hidden="true"></i></a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="copyright">
+      <p>&copy; 2025 Rede Limpa. Todos os direitos reservados. | CNPJ: 45.116.599/0001-03</p>
+    </div>
+  </div>
+</footer>
+
+<script src="js/coude.js"></script>
+</body>
+</html>

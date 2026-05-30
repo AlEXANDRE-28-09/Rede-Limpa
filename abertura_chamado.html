@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-E12FKEGH00"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-E12FKEGH00');
+  </script>
+  
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+  <meta name="description" content="Abrir chamado na Rede Limpa - Solicite assistência técnica para remoção de cabos ociosos, manutenção de redes e infraestrutura urbana">
+  <link rel="shortcut icon" href="../img/Logo_rede_limpa.png" type="image/x-icon">
+  
+  <!-- Fontes e ícones -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  
+  <!-- CSS Principal -->
+  <link rel="stylesheet" href="css/abrir_chamado.css">
+  
+  <title>Rede Limpa • Abrir Chamado</title>
+</head>
+<body>
+
+<!-- ===== SKIP LINK PARA ACESSIBILIDADE ===== -->
+<a href="#main-content" class="skip-link">Pular para o conteúdo principal</a>
+
+<!-- ===== HEADER ===== -->
+<header>
+  <div class="header-container">
+    <div class="logo-container">
+      <a href="home.html" aria-label="Página inicial Rede Limpa">
+        <img src="../img/Logo_rede_limpa.png" alt="Logo Rede Limpa" style="height: 50px; width: auto;">
+      </a>
+    </div>
+    
+    <!-- Menu Hamburguer -->
+    <button class="hamburger" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">
+      <span class="line" aria-hidden="true"></span>
+      <span class="line" aria-hidden="true"></span>
+      <span class="line" aria-hidden="true"></span>
+    </button>
+    
+    <!-- Menu de Navegação -->
+    <nav id="menu" aria-label="Menu principal">
+      <ul class="menu-nav">
+        <li><a href="home.html" class="nav-link"><i class="fas fa-home" aria-hidden="true"></i> Home</a></li>
+        <li><a href="#quem-somos" class="nav-link"><i class="fas fa-info-circle" aria-hidden="true"></i> Quem Somos</a></li>
+        
+        <li class="has-submenu">
+          <a href="#" class="nav-link" id="servicos-link" aria-expanded="false" aria-haspopup="true"><i class="fas fa-cogs" aria-hidden="true"></i> Serviços <i class="fas fa-chevron-down" aria-hidden="true"></i></a>
+          <div class="submenu-container" role="menu" aria-labelledby="servicos-link">
+            <ul class="submenu">
+              <li><a href="#fusao-fibra" role="menuitem">Fusão de Fibra Óptica</a></li>
+              <li><a href="#manutencao-redes" role="menuitem">Manutenção de Redes</a></li>
+              <li><a href="#instalacao-cameras" role="menuitem">Instalação de Câmeras VoIP</a></li>
+              <li><a href="#limpeza-cabos" role="menuitem">Limpeza de Cabos Ociosos</a></li>
+            </ul>
+          </div>
+        </li>
+        
+        <li><a href="abertura_chamado.html" class="nav-link active" aria-current="page"><i class="fas fa-headset" aria-hidden="true"></i> Abrir Chamado</a></li>
+        <li><a href="trabalhe_conosco.html" class="nav-link"><i class="fas fa-briefcase" aria-hidden="true"></i> Trabalhe conosco</a></li>
+        <li><a href="#contato" class="nav-link"><i class="fas fa-envelope" aria-hidden="true"></i> Contato</a></li>
+        <li><a href="noticias.html" class="nav-link"><i class="fas fa-newspaper" aria-hidden="true"></i> Notícia</a></li>
+        <li><a href="nossos_parceiros.html" class="nav-link"><i class="fas fa-handshake" aria-hidden="true"></i> Nossos Parceiros</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main-content">
+  <!-- Hero Section -->
+  <section class="hero-section" aria-labelledby="hero-title">
+    <div class="hero-content">
+      <div class="hero-text">
+        <h1 id="hero-title" class="hero-title">Rede Limpa</h1>
+        <p class="hero-subtitle">Limpando o Presente, Plantando o Futuro</p>
+        <p class="hero-description">Especialistas em organização de infraestrutura urbana e sustentabilidade</p>
+        <div class="hero-buttons">
+          <a href="#quem-somos" class="btn btn-primary">Conheça nossa história</a>
+          <a href="abertura_chamado.html" class="btn btn-secondary">Abrir chamado</a>
+          <a href="coude.html" class="btn btn-secondary">Area do Colaborador</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Título da página -->
+  <h2>Abrir Chamado</h2>
+
+  <div class="container">
+    <!-- Container do Vídeo -->
+    <div class="video-container">
+      <div class="video-wrapper">
+        <video class="logo-video" autoplay loop muted playsinline aria-label="Vídeo institucional da Rede Limpa - Conectando você à sustentabilidade">
+          <source src="../Videos/video_logo_04.mp4" type="video/mp4">
+          Seu navegador não suporta vídeos HTML5.
+        </video>
+      </div>
+      <div class="video-text">
+        <h3>Rede Limpa</h3>
+        <p>Conectando você à sustentabilidade</p>
+      </div>
+    </div>
+    
+    <!-- Formulário -->
+    <div class="form-container">
+      <form id="chamadoForm" action="https://formsubmit.co/maguila.capoeira@hotmail.com" method="POST" enctype="multipart/form-data" aria-label="Formulário de abertura de chamado">
+        <input type="hidden" name="_cc" value="redelimpavem@gmail.com">
+        <input type="hidden" name="_next" value="sucesso.html">
+        <input type="hidden" name="_subject" value="📌 Novo Chamado - Rede Limpa">
+        
+        <div class="form-group">
+          <label for="id_chamado"><i class="fas fa-hashtag" aria-hidden="true"></i> ID do Chamado</label>
+          <input type="text" id="id_chamado" name="id_chamado" readonly aria-readonly="true">
+        </div>
+        
+        <div class="form-row">
+          <div class="form-group">
+            <label for="nome"><i class="fas fa-user" aria-hidden="true"></i> Nome</label>
+            <input type="text" id="nome" name="nome" placeholder="Seu nome" required aria-required="true">
+          </div>
+          
+          <div class="form-group">
+            <label for="sobrenome"><i class="fas fa-user" aria-hidden="true"></i> Sobrenome</label>
+            <input type="text" id="sobrenome" name="sobrenome" placeholder="Seu sobrenome" required aria-required="true">
+          </div>
+        </div>
+        
+        <div class="form-row">
+          <div class="form-group">
+            <label for="estado"><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Estado</label>
+            <select id="estado" name="estado" required aria-required="true">
+              <option value="">Selecione o estado</option>
+            </select>
+          </div>
+          
+          <div class="form-group">
+            <label for="municipio"><i class="fas fa-city" aria-hidden="true"></i> Município</label>
+            <select id="municipio" name="municipio" required aria-required="true">
+              <option value="">Selecione o município</option>
+            </select>
+          </div>
+        </div>
+        
+        <div class="form-group">
+          <label for="cep"><i class="fas fa-mail-bulk" aria-hidden="true"></i> CEP</label>
+          <input type="text" id="cep" name="cep" placeholder="12345-678" required aria-required="true" aria-describedby="cep-help">
+          <small id="cep-help" class="form-help">Digite apenas números</small>
+        </div>
+        
+        <div class="form-group">
+          <label for="rua"><i class="fas fa-road" aria-hidden="true"></i> Rua</label>
+          <input type="text" id="rua" name="rua" readonly placeholder="Rua" required aria-required="true" aria-readonly="true">
+        </div>
+        
+        <div class="form-row">
+          <div class="form-group">
+            <label for="numero">Nº</label>
+            <input type="text" id="numero" name="numero" placeholder="Número" required aria-required="true">
+          </div>
+          
+          <div class="form-group">
+            <label for="bairro">Bairro</label>
+            <input type="text" id="bairro" name="bairro" readonly placeholder="Bairro" required aria-required="true" aria-readonly="true">
+          </div>
+        </div>
+        
+        <div class="form-group">
+          <label for="telefone"><i class="fas fa-phone-alt" aria-hidden="true"></i> Telefone</label>
+          <input type="tel" id="telefone" name="telefone" placeholder="(67) 99210-5051" required aria-required="true" aria-describedby="telefone-help">
+          <small id="telefone-help" class="form-help">Formato: (DD) 9XXXX-XXXX</small>
+        </div>
+        
+        <div class="form-group">
+          <label for="email"><i class="fas fa-envelope" aria-hidden="true"></i> E-mail</label>
+          <input type="email" id="email" name="email" placeholder="contato@redelimpa.com" required aria-required="true">
+        </div>
+        
+        <div class="form-group">
+          <label for="mensagem"><i class="fas fa-comment" aria-hidden="true"></i> Mensagem</label>
+          <textarea id="mensagem" name="mensagem" placeholder="Descreva o problema detalhadamente..." required aria-required="true"></textarea>
+        </div>
+        
+        <div class="form-group">
+          <label for="anexo"><i class="fas fa-paperclip" aria-hidden="true"></i> Anexar Foto do problema</label>
+          <input type="file" id="anexo" name="anexo" accept="image/jpeg,image/png,image/jpg" aria-describedby="anexo-help">
+          <small id="anexo-help" class="form-help">Formatos: JPEG, PNG. Máximo 5MB</small>
+        </div>
+        
+        <div class="form-group">
+          <label for="data_envio"><i class="fas fa-calendar-alt" aria-hidden="true"></i> Data e Hora do Envio</label>
+          <input type="datetime-local" id="data_envio" name="data_envio" required aria-required="true">
+        </div>
+        
+        <div class="checkbox-group">
+          <input type="checkbox" id="aceite" name="aceite" required aria-required="true">
+          <label for="aceite">Li e aceito os <a href="#" aria-label="Termos de Uso">Termos de Uso</a> e a <a href="#" aria-label="Política de Privacidade">Política de Privacidade</a>.</label>
+        </div>
+        
+        <button type="submit" class="btn-submit" aria-label="Enviar chamado">
+          <i class="fas fa-paper-plane" aria-hidden="true"></i> Enviar Chamado
+        </button>
+      </form>
+    </div>
+  </div>
+</main>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="footer-container">
+    <!-- Brand Section -->
+    <div class="footer-brand">
+      <a href="home.html" class="footer-logo" aria-label="Página inicial Rede Limpa">
+        <img src="../img/Logo_rede_limpa.png" alt="Rede Limpa">
+      </a>
+      <p class="footer-tagline"><strong>Rede Limpa:</strong> Juntos por um futuro sustentável! 🌍✨</p>
+    </div>
+    
+    <!-- Contato -->
+    <div class="footer-column">
+      <h3 class="footer-title" id="contato">Contato</h3>
+      <ul class="footer-list" aria-labelledby="contato">
+        <li><a href="https://wa.me/5567992105051?text=Olá!%20Preciso%20de%20ajuda%20com%20um%20chamado" target="_blank" class="footer-link" aria-label="Fale conosco pelo WhatsApp"><i class="fab fa-whatsapp" aria-hidden="true"></i> WhatsApp</a></li>
+        <li><a href="tel:+5567992105051" class="footer-link" aria-label="Ligar para (67) 99210-5051"><i class="fas fa-phone-alt" aria-hidden="true"></i> (67) 99210-5051</a></li>
+        <li><a href="mailto:contato@redelimpa.com" class="footer-link" aria-label="Enviar e-mail para contato@redelimpa.com"><i class="fas fa-envelope" aria-hidden="true"></i> contato@redelimpa.com</a></li>
+        <li class="footer-address"><i class="fas fa-map-pin" aria-hidden="true"></i> Rua Neferson Clair Moraes, 308<br>Campo Grande - MS</li>
+      </ul>
+    </div>
+    
+    <!-- Institucional -->
+    <div class="footer-column">
+      <h3 class="footer-title">Institucional</h3>
+      <ul class="footer-list">
+        <li><a href="home.html" class="footer-link">Home</a></li>
+        <li><a href="index.html#quem-somos" class="footer-link">Quem Somos</a></li>
+        <li><a href="#servicos" class="footer-link">Serviços</a></li>
+        <li><a href="abertura_chamado.html" class="footer-link">Abrir Chamado</a></li>
+        <li><a href="trabalhe_conosco.html" class="footer-link">Trabalhe Conosco</a></li>
+        <li><a href="noticias.html" class="footer-link">Notícias</a></li>
+        <li><a href="nossos_parceiros.html" class="footer-link">Nossos Parceiros</a></li>
+      </ul>
+    </div>
+    
+    <!-- Políticas -->
+    <div class="footer-column">
+      <h3 class="footer-title">Políticas</h3>
+      <ul class="footer-list">
+        <li><a href="politica_de_privacidade.html" class="footer-link">Política de Privacidade</a></li>
+        <li><a href="politica_de_Cookies.html" class="footer-link">Política de Cookies</a></li>
+        <li><a href="termos_de_Uso.html" class="footer-link">Termos de Uso</a></li>
+      </ul>
+    </div>
+    
+    <!-- Redes Sociais -->
+    <div class="footer-column">
+      <h3 class="footer-title">Redes Sociais</h3>
+      <div class="social-icons">
+        <a href="#" target="_blank" class="social-link" aria-label="LinkedIn"><img src="../ico/Linkdin.png" alt="LinkedIn"></a>
+        <a href="https://www.youtube.com/@redelimpanet-br843" target="_blank" class="social-link" aria-label="YouTube"><img src="../ico/youtube.png" alt="YouTube"></a>
+        <a href="#" target="_blank" class="social-link" aria-label="Instagram"><img src="../ico/instagram.png" alt="Instagram"></a>
+        <a href="https://wa.me/5567992105051" target="_blank" class="social-link" aria-label="WhatsApp"><img src="../ico/whatsapp.png" alt="WhatsApp"></a>
+        <a href="mailto:maguila.capoeira@hotmail.com" target="_blank" class="social-link" aria-label="E-mail"><img src="../ico/E-mail.png.crdownload 1.png" alt="E-mail"></a>
+        <a href="#" target="_blank" class="social-link" aria-label="Facebook"><img src="../ico/facebook.png" alt="Facebook"></a>
+        <a href="#" target="_blank" class="social-link" aria-label="Telegram"><img src="../ico/telegram.png" alt="Telegram"></a>
+      </div>
+    </div>
+  </div>
+  
+  <!-- Footer Bottom -->
+  <div class="footer-bottom">
+    <div class="copyright">
+      <p>&copy; 2025 Rede Limpa. Todos os direitos reservados. | <span style="color: var(--secondary-color);">Sustentabilidade e tecnologia</span></p>
+    </div>
+  </div>
+</footer>
+
+<!-- JavaScript unificado -->
+<script src="js/abrir_chamado.js"></script>
+
+</body>
+</html>

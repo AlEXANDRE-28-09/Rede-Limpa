@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <meta name="description" content="Participe da pesquisa: mapeie os fios soltos e poluição visual no seu bairro. Seus dados vão ajudar a cobrar soluções da prefeitura.">
+  <title>Pesquisa Rede Limpa • Fios nos postes do seu bairro</title>
+  <link rel="shortcut icon" href="../img/Logo_rede_limpa.png" type="image/x-icon">
+  <!-- Google Fonts e Font Awesome -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+  <link rel="stylesheet" href="css/pesquisa.css">
+</head>
+<body>
+
+<!-- ===== SKIP LINK PARA ACESSIBILIDADE ===== -->
+<a href="#main-content" class="skip-link">Pular para o conteúdo principal</a>
+
+<!-- ===== HEADER ===== -->
+<header>
+  <div class="header-container">
+    <div class="logo-container">
+      <a href="../home.html" aria-label="Página inicial Rede Limpa">
+        <img src="../img/Logo_rede_limpa.png" alt="Rede Limpa" style="height: 50px; width: auto;">
+      </a>
+    </div>
+
+    <button class="hamburger" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">
+      <span class="line" aria-hidden="true"></span>
+      <span class="line" aria-hidden="true"></span>
+      <span class="line" aria-hidden="true"></span>
+    </button>
+
+    <nav id="menu" aria-label="Menu principal">
+      <ul class="menu-nav">
+        <li><a href="../home.html" class="nav-link"><i class="fas fa-home" aria-hidden="true"></i> Home</a></li>
+        <li><a href="../home.html#quem-somos" class="nav-link"><i class="fas fa-info-circle" aria-hidden="true"></i> Quem Somos</a></li>
+
+        <li class="has-submenu">
+          <a href="#" class="nav-link" id="servicos-link" aria-expanded="false" aria-haspopup="true"><i class="fas fa-cogs" aria-hidden="true"></i> Serviços <i class="fas fa-chevron-down" aria-hidden="true"></i></a>
+          <div class="submenu-container" role="menu" aria-labelledby="servicos-link">
+            <ul class="submenu">
+              <li><a href="../qrcode/qrcode.html" role="menuitem"><i class="fas fa-qrcode" aria-hidden="true"></i> Gerador QR Code</a></li>
+              <li><a href="../pesquisa/pesquisa.html" role="menuitem"><i class="fas fa-chart-simple" aria-hidden="true"></i> Pesquisa</a></li>
+              <li><a href="../home.html#fusao-fibra" role="menuitem"><i class="fas fa-bolt" aria-hidden="true"></i> Fusão de Fibra Óptica</a></li>
+              <li><a href="../home.html#manutencao-redes" role="menuitem"><i class="fas fa-network-wired" aria-hidden="true"></i> Manutenção de Redes</a></li>
+              <li><a href="../home.html#instalacao-cameras" role="menuitem"><i class="fas fa-video" aria-hidden="true"></i> Instalação de Câmeras VoIP</a></li>
+              <li><a href="../home.html#limpeza-cabos" role="menuitem"><i class="fas fa-broom" aria-hidden="true"></i> Limpeza de Cabos Ociosos</a></li>
+            </ul>
+          </div>
+        </li>
+
+        <li><a href="../abertura_chamado.html" class="nav-link"><i class="fas fa-headset" aria-hidden="true"></i> Abrir Chamado</a></li>
+        <li><a href="../trabalhe_conosco.html" class="nav-link"><i class="fas fa-briefcase" aria-hidden="true"></i> Trabalhe conosco</a></li>
+        <li><a href="../home.html#contato" class="nav-link"><i class="fas fa-envelope" aria-hidden="true"></i> Contato</a></li>
+        <li><a href="../noticias.html" class="nav-link"><i class="fas fa-newspaper" aria-hidden="true"></i> Notícia</a></li>
+        <li><a href="../nossos_parceiros.html" class="nav-link"><i class="fas fa-handshake" aria-hidden="true"></i> Nossos Parceiros</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main-content">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Os fios soltos no seu bairro são um problema?</h1>
+      <p>Ajude a mapear a situação da fiação ociosa e poluição visual nos postes. Sua resposta anônima vai fortalecer um relatório técnico para prefeituras e concessionárias.</p>
+      <div class="hero-buttons">
+        <a href="#pesquisa" class="btn btn-primary"><i class="fas fa-pencil-alt" aria-hidden="true"></i> Responder enquete</a>
+        <a href="#dashboard" class="btn btn-outline"><i class="fas fa-chart-line" aria-hidden="true"></i> Ver resultados agregados</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FORMULÁRIO DA ENQUETE -->
+  <section id="pesquisa" class="form-section">
+    <div class="container">
+      <h2>📍 Mapeamento de fios ociosos no seu bairro</h2>
+      <p>Leva menos de 2 minutos. Todos os campos são importantes para o diagnóstico.</p>
+      <form id="surveyForm" class="survey-form">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="cep"><i class="fas fa-map-marker-alt" aria-hidden="true"></i> CEP</label>
+            <input type="text" id="cep" name="cep" placeholder="00000-000" autocomplete="off" aria-describedby="cep-help">
+            <small id="cep-help" class="form-help">Digite o CEP e aguarde o preenchimento automático</small>
+          </div>
+          <div class="form-group">
+            <label for="bairro"><i class="fas fa-building" aria-hidden="true"></i> Bairro *</label>
+            <input type="text" id="bairro" name="bairro" placeholder="Ex: Centro, Jardim América" required>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="cidade"><i class="fas fa-city" aria-hidden="true"></i> Cidade *</label>
+            <input type="text" id="cidade" name="cidade" placeholder="Campo Grande" required>
+          </div>
+          <div class="form-group">
+            <label for="estado"><i class="fas fa-map" aria-hidden="true"></i> Estado *</label>
+            <select id="estado" name="estado" required>
+              <option value="">Selecione</option>
+              <option value="MS" selected>Mato Grosso do Sul</option>
+              <option value="SP">São Paulo</option>
+              <option value="RJ">Rio de Janeiro</option>
+              <option value="MG">Minas Gerais</option>
+              <option value="PR">Paraná</option>
+              <option value="RS">Rio Grande do Sul</option>
+              <option value="SC">Santa Catarina</option>
+              <option value="BA">Bahia</option>
+              <option value="PE">Pernambuco</option>
+              <option value="GO">Goiás</option>
+              <option value="DF">Distrito Federal</option>
+              <option value="MT">Mato Grosso</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="question-group">
+          <label>Na sua rua, quantos postes têm muitos fios soltos ou emaranhados?</label>
+          <div class="radio-group">
+            <label class="radio-option"><input type="radio" name="quantidade" value="poucos"> Poucos (até 3 postes)</label>
+            <label class="radio-option"><input type="radio" name="quantidade" value="medios"> Médios (4 a 10 postes)</label>
+            <label class="radio-option"><input type="radio" name="quantidade" value="muitos"> Muitos (mais de 10)</label>
+            <label class="radio-option"><input type="radio" name="quantidade" value="nenhum"> Nenhum problema aparente</label>
+          </div>
+        </div>
+
+        <div class="question-group">
+          <label>Você já presenciou ou ouviu falar de acidentes relacionados a fios caídos ou curtos-circuitos em postes?</label>
+          <div class="radio-group">
+            <label class="radio-option"><input type="radio" name="acidente" value="sim"> Sim, já presenciei</label>
+            <label class="radio-option"><input type="radio" name="acidente" value="nao"> Não, nunca</label>
+            <label class="radio-option"><input type="radio" name="acidente" value="nao_sei"> Não sei / não lembro</label>
+          </div>
+        </div>
+
+        <div class="question-group">
+          <label>Em uma escala de 1 a 5, o quanto você considera que a poluição visual dos fios afeta a beleza do bairro?</label>
+          <div class="range-group">
+            <span>1 (nada)</span>
+            <input type="range" id="impacto" name="impacto" min="1" max="5" value="3" step="1">
+            <span>5 (muito)</span>
+            <output id="impactoValue">3</output>
+          </div>
+        </div>
+
+        <div class="question-group">
+          <label>Além dos fios, você nota outros problemas?</label>
+          <textarea name="observacoes" rows="2" placeholder="Ex: cabos pendurados baixo, risco de choque, poste sobrecarregado..."></textarea>
+        </div>
+
+        <div class="checkbox-group">
+          <input type="checkbox" id="autoriza" name="autoriza" required>
+          <label for="autoriza">Autorizo o uso anônimo dos dados para compor relatórios e cobranças aos órgãos públicos.</label>
+        </div>
+
+        <button type="submit" class="btn-submit"><i class="fas fa-paper-plane" aria-hidden="true"></i> Enviar resposta</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- DASHBOARD DE RESULTADOS -->
+  <section id="dashboard" class="dashboard-section">
+    <div class="container">
+      <h2>📊 Resultados da pesquisa colaborativa</h2>
+      <p>Dados agregados por estado, cidade e bairro. Quanto mais pessoas participam, mais preciso fica o diagnóstico.</p>
+
+      <div class="dashboard-grid">
+        <div class="stat-card">
+          <i class="fas fa-users" aria-hidden="true"></i>
+          <div class="stat-number" id="totalRespostas">0</div>
+          <div class="stat-label">respostas coletadas</div>
+        </div>
+        <div class="stat-card">
+          <i class="fas fa-map-marked-alt" aria-hidden="true"></i>
+          <div class="stat-number" id="totalEstados">0</div>
+          <div class="stat-label">estados mapeados</div>
+        </div>
+        <div class="stat-card">
+          <i class="fas fa-city" aria-hidden="true"></i>
+          <div class="stat-number" id="totalCidades">0</div>
+          <div class="stat-label">cidades mapeadas</div>
+        </div>
+        <div class="stat-card">
+          <i class="fas fa-building" aria-hidden="true"></i>
+          <div class="stat-number" id="totalBairros">0</div>
+          <div class="stat-label">bairros mapeados</div>
+        </div>
+        <div class="stat-card">
+          <i class="fas fa-exclamation-triangle" aria-hidden="true"></i>
+          <div class="stat-number" id="percentualProblemas">0%</div>
+          <div class="stat-label">relatam muitos fios soltos</div>
+        </div>
+      </div>
+
+      <div class="chart-box">
+        <h3><i class="fas fa-map" aria-hidden="true"></i> Ranking de Estados com mais reclamações</h3>
+        <div class="chart-canvas-wrapper">
+          <canvas id="estadoChart"></canvas>
+        </div>
+      </div>
+
+      <div class="chart-box">
+        <h3><i class="fas fa-city" aria-hidden="true"></i> Ranking de Cidades com mais reclamações (Top 10)</h3>
+        <div class="chart-canvas-wrapper">
+          <canvas id="cidadeChart"></canvas>
+        </div>
+      </div>
+
+      <div class="chart-box">
+        <h3><i class="fas fa-building" aria-hidden="true"></i> Ranking de Bairros com mais reclamações (Top 15)</h3>
+        <div class="chart-canvas-wrapper">
+          <canvas id="bairroChart"></canvas>
+        </div>
+      </div>
+
+      <div class="data-table-container">
+        <h3>📋 Detalhamento completo por localidade</h3>
+        <div class="table-wrapper">
+          <table id="dataTable" class="data-table">
+            <thead>
+              <tr><th>Estado</th><th>Cidade</th><th>Bairro</th><th>Quantidade</th><th>Acidente</th><th>Impacto</th></tr>
+            </thead>
+            <tbody id="tableBody">
+              <tr><td colspan="6">Carregando dados...</td></tr>
+            </tbody>
+           </table>
+        </div>
+      </div>
+
+      <div class="export-buttons">
+        <button id="exportCSV" class="btn btn-secondary"><i class="fas fa-download" aria-hidden="true"></i> Exportar dados (CSV)</button>
+        <button id="copyReport" class="btn btn-outline"><i class="fas fa-copy" aria-hidden="true"></i> Copiar relatório resumido</button>
+      </div>
+      <p class="dashboard-note">* Os dados são armazenados apenas no seu navegador para demonstração.</p>
+    </div>
+  </section>
+</main>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="footer-container">
+    <div class="footer-brand">
+      <a href="../home.html" class="footer-logo" aria-label="Página inicial Rede Limpa">
+        <img src="../img/Logo_rede_limpa.png" alt="Logo Rede Limpa">
+      </a>
+      <p class="footer-tagline"><strong>Rede Limpa: Juntos por um futuro sustentável! 🌍✨</strong></p>
+    </div>
+
+    <div class="footer-column">
+      <h3 class="footer-title">Contato</h3>
+      <ul class="footer-list">
+        <li><a href="https://wa.me/5567992105051" target="_blank" class="footer-link"><i class="fab fa-whatsapp" aria-hidden="true"></i> WhatsApp</a></li>
+        <li><a href="tel:+55(67)99210-5051" class="footer-link"><i class="fas fa-phone-alt" aria-hidden="true"></i> (67) 99210-5051</a></li>
+        <li><a href="mailto:redelimpa_vem@outlook.com" class="footer-link"><i class="fas fa-envelope" aria-hidden="true"></i> redelimpa_vem@outlook.com</a></li>
+        <li class="footer-address"><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Rua Neferson Clair Moraes, 308 casa 121, Campo Grande MS</li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h3 class="footer-title">Institucional</h3>
+      <ul class="footer-list">
+        <li><a href="../home.html" class="footer-link">Home</a></li>
+        <li><a href="../home.html#quem-somos" class="footer-link">Quem Somos</a></li>
+        <li><a href="../abertura_chamado.html" class="footer-link">Abrir Chamado</a></li>
+        <li><a href="../trabalhe_conosco.html" class="footer-link">Trabalhe Conosco</a></li>
+        <li><a href="../noticias.html" class="footer-link">Notícias</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h3 class="footer-title">Políticas</h3>
+      <ul class="footer-list">
+        <li><a href="../politica_de_privacidade.html" class="footer-link">Política de Privacidade</a></li>
+        <li><a href="../politica_de_cookies.html" class="footer-link">Política de Cookies</a></li>
+        <li><a href="../termos_de_uso.html" class="footer-link">Termos de Uso</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h3 class="footer-title">Redes Sociais</h3>
+      <div class="social-icons">
+        <a href="#" target="_blank" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
+        <a href="https://youtube.com/@redelimpa8134" target="_blank" class="social-link" aria-label="YouTube"><i class="fab fa-youtube" aria-hidden="true"></i></a>
+        <a href="#" target="_blank" class="social-link" aria-label="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+        <a href="https://wa.me/5567992105051" target="_blank" class="social-link" aria-label="WhatsApp"><i class="fab fa-whatsapp" aria-hidden="true"></i></a>
+        <a href="mailto:redelimpa_vem@outlook.com" target="_blank" class="social-link" aria-label="E-mail"><i class="fas fa-envelope" aria-hidden="true"></i></a>
+        <a href="#" target="_blank" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+        <a href="#" target="_blank" class="social-link" aria-label="Telegram"><i class="fab fa-telegram-plane" aria-hidden="true"></i></a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="copyright">
+      <p>&copy; 2025 Rede Limpa. Todos os direitos reservados. | CNPJ: 45.116.599/0001-03</p>
+    </div>
+  </div>
+</footer>
+
+<script src="js/pesquisa.js"></script>
+</body>
+</html>

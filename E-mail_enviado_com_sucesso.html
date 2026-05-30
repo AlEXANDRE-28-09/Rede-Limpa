@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carrossel Circular Infinito</title>
+  <style>
+    /* Estilo geral do carrossel */
+    .carousel {
+      position: relative;
+      width: 45%; /* Define a largura do carrossel */
+      margin: 0 auto; /* Centraliza o carrossel */
+      overflow: hidden; /* Esconde os itens fora da área visível */
+    }
+
+    .carousel-track {
+      display: flex;
+      transition: transform 0.5s ease-in-out; /* Animação suave para transição entre os itens */
+      width: 100%;
+    }
+
+    .carousel-item {
+      min-width: 100%; /* Exibe um item por vez */
+      box-sizing: border-box;
+    }
+
+    .carousel-item img {
+      width: 100%; /* A imagem se ajusta ao tamanho do item */
+      height: auto;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Estrutura do carrossel -->
+  <div class="carousel">
+    <div class="carousel-track">
+      <div class="carousel-item">
+        <img src="/img/tele_chico.jpg" alt="Telechico">
+      </div>
+      <div class="carousel-item">
+        <img src="/img/Responsabilidade ambiental.png" alt="Responsabilidade ambiental">
+      </div>
+      <div class="carousel-item">
+        <img src="/img/tele_chico.jpg" alt="Telechico">
+      </div>
+      <div class="carousel-item">
+        <img src="/img/Trabalhando com responsabilidade ambiental.png" alt="Trabalhando com responsabilidade ambiental">
+      </div>
+      <!-- Clonando os itens para criar um loop contínuo -->
+      <div class="carousel-item">
+        <img src="/img/tele_chico.jpg" alt="Telechico">
+      </div>
+      <div class="carousel-item">
+        <img src="/img/Responsabilidade ambiental.png" alt="Responsabilidade ambiental">
+      </div>
+    </div>
+  </div>
+
+
+
+</body>
+</html>

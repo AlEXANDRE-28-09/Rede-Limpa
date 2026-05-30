@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="shortcut icon" href="img/Logo_rede_limpa.png" type="image/x-icon">
+  <title>Galeria de Trabalhos - Rede Limpa</title>
+  
+  <!-- Font Awesome para ícones -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Fontes modernas -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="css/home.css">
+  <link rel="stylesheet" href="css/galeria.css">
+</head>
+<body>
+
+<!-- HEADER ATUALIZADO (mesmo da home) -->
+<header>
+  <div class="header-container">
+    <div class="logo-container">
+      <a href="home.html">
+        <img src="img/Logo_rede_limpa.png" alt="Rede Limpa" style="height: 50px; width: auto;">
+      </a>
+    </div>
+    
+    <!-- Menu Hamburguer -->
+    <button class="hamburger" id="menuToggle" aria-label="Menu">
+      <span class="line"></span>
+      <span class="line"></span>
+      <span class="line"></span>
+    </button>
+    
+    <!-- Menu de Navegação COM ÍCONES -->
+    <nav id="menu">
+      <ul class="menu-nav">
+        <li><a href="home.html" class="nav-link"><i class="fas fa-home"></i> Home</a></li>
+        <li><a href="#quem-somos" class="nav-link"><i class="fas fa-info-circle"></i> Quem Somos</a></li>
+        
+        <li class="has-submenu">
+          <a href="#" class="nav-link"><i class="fas fa-cogs"></i> Serviços <i class="fas fa-chevron-down"></i></a>
+          <div class="submenu-container">
+            <ul class="submenu">
+              <li><a href="#fusao-fibra"><i class="fas fa-bolt"></i> Fusão de Fibra Óptica</a></li>
+              <li><a href="#manutencao-redes"><i class="fas fa-network-wired"></i> Manutenção de Redes</a></li>
+              <li><a href="#instalacao-cameras"><i class="fas fa-video"></i> Instalação de Câmeras VoIP</a></li>
+              <li><a href="#limpeza-cabos"><i class="fas fa-broom"></i> Limpeza de Cabos Ociosos</a></li>
+            </ul>
+          </div>
+        </li>
+        
+        <li><a href="abertura_chamado.html" class="nav-link"><i class="fas fa-headset"></i> Abrir Chamado</a></li>
+        <li><a href="trabalhe_conosco.html" class="nav-link"><i class="fas fa-briefcase"></i> Trabalhe conosco</a></li>
+        <li><a href="#contato" class="nav-link"><i class="fas fa-envelope"></i> Contato</a></li>
+        <li><a href="noticias.html" class="nav-link"><i class="fas fa-newspaper"></i> Notícia</a></li>
+        <li><a href="nossos_parceiros.html" class="nav-link"><i class="fas fa-handshake"></i> Nossos Parceiros</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- Cabeçalho da Galeria -->
+  <section class="gallery-header">
+    <h1>📸 Nossos Trabalhos Realizados</h1>
+    <p>Conheça alguns dos projetos que já transformamos. Clique nas imagens para ampliar.</p>
+  </section>
+
+  <!-- Filtros -->
+  <div class="gallery-filters">
+    <button class="filter-btn active" data-filter="all">📌 Todos</button>
+    <button class="filter-btn" data-filter="organizacao">🗂️ Organização de Rede</button>
+    <button class="filter-btn" data-filter="ponto">⚡ Pontos Eletrônicos</button>
+  </div>
+
+  <!-- Grid da Galeria -->
+  <div class="gallery-grid" id="galleryGrid"></div>
+</main>
+
+<!-- FOOTER ATUALIZADO (mesmo da home) -->
+<footer id="contato">
+  <div class="footer-container">
+    <div class="footer-brand">
+      <a href="home.html" class="footer-logo">
+        <img src="img/Logo_rede_limpa.png" alt="Logo Rede Limpa">
+      </a>
+      <p class="footer-tagline">
+        <strong>Rede Limpa: Juntos por um futuro sustentável! 🌍✨</strong>
+      </p>
+    </div>
+
+    <!-- Contato -->
+    <div class="footer-column">
+      <h3 class="footer-title">Contato</h3>
+      <ul class="footer-list">
+        <li><a href="https://wa.me/5567992105051?text=Ol%C3%A1!%20Somos%20da%20equipr%20Rede%20limpa.%0AEm%20que%20posso%20ajudar?" target="_blank" class="footer-link"><i class="fab fa-whatsapp"></i> WhatsApp</a></li>
+        <li><a href="tel:+55(67)99210-5051" class="footer-link"><i class="fas fa-phone-alt"></i> Telefone: (67) 99210-5051</a></li>
+        <li><a href="mailto:contato@redelimp.com" class="footer-link"><i class="fas fa-envelope"></i> E-mail: contato@redelimp.com</a></li>
+        <li class="footer-address"><i class="fas fa-map-marker-alt"></i> Endereço: Rua Neferson Clair Moraes<br>308 casa 121, Campo Grande MS</li>
+      </ul>
+    </div>
+
+    <!-- Institucional -->
+    <div class="footer-column">
+      <h3 class="footer-title">Institucional</h3>
+      <ul class="footer-list">
+        <li><a href="home.html" class="footer-link"><i class="fas fa-chevron-right"></i> Home</a></li>
+        <li><a href="#quem-somos" class="footer-link"><i class="fas fa-chevron-right"></i> Quem Somos</a></li>
+        <li><a href="abertura_chamado.html" class="footer-link"><i class="fas fa-chevron-right"></i> Abrir Chamado</a></li>
+        <li><a href="trabalhe_conosco.html" class="footer-link"><i class="fas fa-chevron-right"></i> Trabalhe Conosco</a></li>
+        <li><a href="#contato" class="footer-link"><i class="fas fa-chevron-right"></i> Contato</a></li>
+        <li><a href="noticias.html" class="footer-link"><i class="fas fa-chevron-right"></i> Notícias</a></li>
+      </ul>
+    </div>
+
+    <!-- Políticas -->
+    <div class="footer-column">
+      <h3 class="footer-title">Políticas</h3>
+      <ul class="footer-list">
+        <li><a href="politica_de_peivacidade.html" class="footer-link"><i class="fas fa-chevron-right"></i> Política de Privacidade</a></li>
+        <li><a href="política_de_Cookies.html" class="footer-link"><i class="fas fa-chevron-right"></i> Política de Cookies</a></li>
+        <li><a href="termos_de_Uso.html" class="footer-link"><i class="fas fa-chevron-right"></i> Termos de Uso</a></li>
+      </ul>
+    </div>
+
+    <!-- Redes Sociais -->
+    <div class="footer-column">
+      <h3 class="footer-title">Redes Sociais</h3>
+      <div class="social-icons">
+        <a href="#" target="_blank" class="social-link" aria-label="LinkedIn">
+          <img src="ico/Linkdin.png" alt="LinkedIn">
+        </a>
+        <a href="https://youtube.com/@redelimpa8134?si=TpqjrFKUXVLEd5I2" target="_blank" class="social-link" aria-label="YouTube">
+          <img src="ico/youtube.png" alt="YouTube">
+        </a>
+        <a href="#" target="_blank" class="social-link" aria-label="Instagram">
+          <img src="ico/instagram.png" alt="Instagram">
+        </a>
+        <a href="https://wa.me/5567992105051?text=Ol%C3%A1!%20Somos%20da%20equipr%20Rede%20limpa.%0AEm%20que%20posso%20ajudar?" target="_blank" class="social-link" aria-label="WhatsApp">
+          <img src="ico/whatsapp.png" alt="WhatsApp">
+        </a>
+        <a href="mailto:maguila.capoeira@hotmail.com" target="_blank" class="social-link" aria-label="E-mail">
+          <img src="ico/E-mail.png.crdownload 1.png" alt="E-mail">
+        </a>
+        <a href="#" target="_blank" class="social-link" aria-label="Facebook">
+          <img src="ico/facebook.png" alt="Facebook">
+        </a>
+        <a href="https://www.instagram.com/redelimpabrasil?utm_source=qr&igsh=amJjeHlicGQxaDY2" target="_blank" class="social-link" aria-label="Telegram">
+          <img src="ico/telegram.png" alt="Telegram">
+        </a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="copyright">
+      <p>&copy; 2025 Rede Limpa. Todos os direitos reservados. V.2</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Lightbox Modal -->
+<div id="lightboxModal" class="lightbox">
+  <span class="lightbox-close">&times;</span>
+  <span class="lightbox-prev">&#10094;</span>
+  <span class="lightbox-next">&#10095;</span>
+  <img class="lightbox-content" id="lightboxImage">
+  <div class="lightbox-caption" id="lightboxCaption"></div>
+</div>
+
+<script src="js/galeria.js"></script>
+<script src="js/cookies.js"></script>
+
+<script>
+  // Menu Hamburguer para a galeria
+  const menuToggle = document.getElementById('menuToggle');
+  const menu = document.getElementById('menu');
+
+  if (menuToggle) {
+    menuToggle.addEventListener('click', () => {
+      menu.classList.toggle('active');
+      menuToggle.classList.toggle('active');
+    });
+  }
+
+  // Submenu mobile
+  const hasSubmenuItems = document.querySelectorAll('.has-submenu');
+  hasSubmenuItems.forEach(item => {
+    const link = item.querySelector('a');
+    link.addEventListener('click', function(e) {
+      if (window.innerWidth <= 768) {
+        e.preventDefault();
+        e.stopPropagation();
+        hasSubmenuItems.forEach(otherItem => {
+          if (otherItem !== item) otherItem.classList.remove('active');
+        });
+        item.classList.toggle('active');
+      }
+    });
+  });
+
+  // Fechar menu ao clicar fora
+  document.addEventListener('click', (e) => {
+    if (menu && menuToggle && !menu.contains(e.target) && !menuToggle.contains(e.target)) {
+      menu.classList.remove('active');
+      menuToggle.classList.remove('active');
+    }
+  });
+</script>
+
+</body>
+</html>
